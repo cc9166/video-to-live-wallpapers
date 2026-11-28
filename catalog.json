@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T13:08:06Z",
+  "updatedAt": "2026-11-28T13:31:56Z",
   "items": [
     {
       "id": "asset-741d5614c1690a0a0faaaf5e",
@@ -1486,7 +1486,7 @@
       "credit": "用户导入",
       "license": "用户确认已获得 App 公开发布授权（小红书来源）",
       "sourceURL": "https://www.xiaohongshu.com/",
-      "premium": true
+      "premium": false
     },
     {
       "id": "asset-1ed5964d6347147690ce4311",
@@ -1498,7 +1498,7 @@
       "credit": "用户导入",
       "license": "用户确认已获得 App 公开发布授权（小红书来源）",
       "sourceURL": "https://www.xiaohongshu.com/",
-      "premium": true
+      "premium": false
     },
     {
       "id": "asset-e333c4c55a5528d1d001db13",
@@ -1542,11 +1542,11 @@
       "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-55a974377fd76641977189e72b2cbd65.png",
       "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-ecc9066c293d032aa2114e0694c2a95a.jpg",
       "title": "双主角海报",
-      "category": "architecture",
+      "category": "abstract",
       "credit": "用户导入",
       "license": "用户确认已获得 App 公开发布授权（小红书来源）",
       "sourceURL": "https://www.xiaohongshu.com/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-4cfeaad0c083268ccf79d775",
@@ -2130,7 +2130,7 @@
       "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-b732b1b77e00015258e22f39f4efcc65.jpg",
       "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-812dcb6258ef3b453233e595fc108f97.jpg",
       "title": "Neon Rain Window",
-      "category": "architecture",
+      "category": "nature",
       "credit": "dpsinghbhullar",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/photo/28993160/",
