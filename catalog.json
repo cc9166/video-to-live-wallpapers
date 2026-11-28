@@ -1,415 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27T10:15:36Z",
+  "updatedAt": "2026-11-28T13:08:06Z",
   "items": [
-    {
-      "id": "asset-903ee7ba83992798d8e6c3bc",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-be1373fef7e336a400986ecb6efc8684.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-3d94b365da84e5e082b983bed7dd1e79.jpg",
-      "title": "沙浪起伏",
-      "category": "nature",
-      "credit": "Pexels / Taryn Elliott",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/brown-sand-under-gray-sky-4405243/",
-      "premium": false
-    },
-    {
-      "id": "asset-233a7fafe5ca702b59f9420c",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-2e9f670f288d6cffd4e334a21d0527fe.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-3b2f5986598e64b58a7e5f8e06c6648d.jpg",
-      "title": "金色沙丘",
-      "category": "nature",
-      "credit": "Pexels / KJeremy",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/a-desert-with-a-plane-flying-over-it-16265138/",
-      "premium": false
-    },
-    {
-      "id": "asset-b0245a464a22edf1b43743b5",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-46027ac129a15c1473201dc53692c695.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-34fc83c3af5ff36be4fc50dba58767ad.jpg",
-      "title": "大漠孤烟",
-      "category": "nature",
-      "credit": "Pexels / Tanya",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/vertical-shot-of-desert-dunes-11371498/",
-      "premium": false
-    },
-    {
-      "id": "asset-3b1ff64d615692522fdcd262",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-81ae0b6fadfc2e422198bffcd96d61b1.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-56065f85202fb1a93427f7da3ac928c6.jpg",
-      "title": "沙海纹理",
-      "category": "nature",
-      "credit": "Pexels / Daniel Bernardi",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/clear-sky-over-desert-by-sea-10869006/",
-      "premium": false
-    },
-    {
-      "id": "asset-da8818b6e4447fef63b64271",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-cb123fff7ccb04eb46045b7946d343d0.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-23d5486db04d787b5aef985c11984e7d.jpg",
-      "title": "盛夏海风",
-      "category": "nature",
-      "credit": "Pexels / Tuấn Vũ",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/glowing-sunlight-reflection-on-ocean-waves-40050198/",
-      "premium": true
-    },
-    {
-      "id": "asset-f9309492d82726260dddddc2",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-6cb04f07b60a30ce2fea515fef7fe39d.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-17f1c8a7206256bbfd448e6b07373e39.jpg",
-      "title": "夏日浪花",
-      "category": "nature",
-      "credit": "Pexels / Mia",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/close-up-of-wavy-water-17396296/",
-      "premium": true
-    },
-    {
-      "id": "asset-60c426626642eb4d902879f1",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-629d39011e44569ae1d499e98c445aff.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-bf240d96e2a4cc3ff1ee0779f1ff417c.jpg",
-      "title": "夏天精选1",
-      "category": "nature",
-      "credit": "Pexels / Vitória Zanella",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/calm-beach-shoreline-with-gentle-waves-35562646/",
-      "premium": true
-    },
-    {
-      "id": "asset-75aacf9cfb4a13173d5c61d5",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-0f997aee5f258ad3fb5233279d020824.png",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-c4a49709bf0cf591c2e3d7cc607fc973.jpg",
-      "title": "夏天精选2",
-      "category": "nature",
-      "credit": "Pexels / Enes Akdoğan",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/sunlight-reflecting-in-sea-26588312/",
-      "premium": true
-    },
-    {
-      "id": "asset-6bd62fb605b5d473d7ef7bed",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-968ba8a75fc83a239f282641975765b1.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-eedd7bbc217d16efe1a83f68d8ee87fa.jpg",
-      "title": "夏天精选3",
-      "category": "nature",
-      "credit": "Pexels / Vera Emilie",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/calm-blue-sea-18001087/",
-      "premium": true
-    },
-    {
-      "id": "asset-d53a4dc4d5b471ed23a2e3d5",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-1e503b0a699dc59fa5cc6917b5ec6e66.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-63d6948ed4417c51ef0e32c51090fef0.jpg",
-      "title": "夏天精选4",
-      "category": "nature",
-      "credit": "Pexels / Atlantic Ambience",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/the-sea-under-the-blue-sky-and-white-clouds-12597068/",
-      "premium": true
-    },
-    {
-      "id": "asset-4586232095259c3c81a3f1b0",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-0c790ed4764e0756cf873c6a97ee88b7.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-ea1792974757f88952f4fd9b102d62f3.jpg",
-      "title": "夏天动态1",
-      "category": "nature",
-      "credit": "Pexels / RDNE Stock project",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/sea-shells-and-starfish-on-sand-8456359/",
-      "premium": true
-    },
-    {
-      "id": "asset-44099ba0f860acd6aa91a4f8",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-a6c5c130d603df27b1ee8ea9600cfbfb.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-7b927b62d23fff578942e3884ea968f2.jpg",
-      "title": "夏浪轻涌",
-      "category": "nature",
-      "credit": "Pexels / Paul Uchechukwu 🇳🇬",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/serene-waves-at-sunset-on-tranquil-beach-41055265/",
-      "premium": true
-    },
-    {
-      "id": "asset-2f4e3bdb66e80e851431d3c4",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d79c3e1aa9a291db2e14a1ab81c83914.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-3df2cb17ee877de7f11861716fc90257.jpg",
-      "title": "夏日碧波",
-      "category": "nature",
-      "credit": "Pexels / Nrlh Semiz",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/vibrant-blue-ocean-waves-captured-from-above-40059176/",
-      "premium": false
-    },
-    {
-      "id": "asset-58fb727297340d06689bebf6",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d7f28ae1b88ddc9da7321535d30ac902.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-fdbe83c84d210b95c8689024d94c76d5.jpg",
-      "title": "阳光海岸",
-      "category": "nature",
-      "credit": "Pexels / Igor Sanches",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/vibrant-ocean-waves-crashing-on-shoreline-35541116/",
-      "premium": false
-    },
-    {
-      "id": "asset-ab4ae54aae583455ae0ed5c7",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-804fd50284d7d8ffea3ffff3f75f0c4d.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-e312b9586bdd5a8416c7de07f902f762.jpg",
-      "title": "仲夏晴海",
-      "category": "nature",
-      "credit": "Pexels / Rahime Gül",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/ocean-waves-crashing-14198927/",
-      "premium": false
-    },
-    {
-      "id": "asset-63b70f8329191a7624a6eaa4",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-5ade464c0b7584b86cee26c854d8be74.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-81810087d411a613110412bdc4c607b7.jpg",
-      "title": "盛夏海风",
-      "category": "nature",
-      "credit": "Pexels / Ahmed ؜",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/waves-of-the-ocean-9620654/",
-      "premium": false
-    },
-    {
-      "id": "asset-8f7fcbf7c70f136ea5cf9f0b",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-e8eab7ab53a5c8e39c6ad5780fdd97fe.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-2bf87731b7c130356ba8e540967db0e9.jpg",
-      "title": "夏日浪花",
-      "category": "nature",
-      "credit": "Pexels / Tien Nguyen",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/hoang-hon-bi-n-18498060/",
-      "premium": false
-    },
-    {
-      "id": "asset-e6345c83a0b5582b4bc56c5f",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-98bab0913acbc127546a4f36f0246430.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-a57f85490d554b9eb74c7bf8ffe10ece.jpg",
-      "title": "棕影海滩",
-      "category": "nature",
-      "credit": "Pexels / ablho prro",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/tropical-beach-with-hanging-pandanus-plant-39648150/",
-      "premium": true
-    },
-    {
-      "id": "asset-d0f2042be2f720aae8e6177f",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-45416260dca170610b93634b99a7619c.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-7b757fa321e0d92d7495cf42eba21242.jpg",
-      "title": "碧海椰风",
-      "category": "nature",
-      "credit": "Pexels / Nandhakishor P",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/scenic-tropical-beach-with-palm-trees-and-rocky-shoreline-33071323/",
-      "premium": true
-    },
-    {
-      "id": "asset-ce9674f3cddf7824893fc98a",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-bb8452dd734083d1d9a53536481b1a6c.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-3b887d6074484cd8ac30384abbdf8620.jpg",
-      "title": "热带浅滩",
-      "category": "nature",
-      "credit": "Pexels / Priscila Almeida",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/tropical-beach-with-coconut-palms-and-ocean-waves-31377612/",
-      "premium": true
-    },
-    {
-      "id": "asset-8aa651880d240f023b64580a",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-263a95bad178fb283220ec131a1ce598.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-21205fb3f4e5a0b7cc520564ce87ad1f.jpg",
-      "title": "热带记忆精选4",
-      "category": "nature",
-      "credit": "Pexels / Uday Veeru",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/tropical-coastal-sunrise-with-palm-trees-39014750/",
-      "premium": true
-    },
-    {
-      "id": "asset-d2f36d20ce57b0fdd35b3b08",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-5948c3409c74b6ddb966eb222d9e8e99.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-7c633391bbf060ddd5d0c58e9fa50fdf.jpg",
-      "title": "热带记忆精选2",
-      "category": "nature",
-      "credit": "Pexels / bynamnamnam",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/tropical-beach-with-palm-trees-and-ocean-waves-34359832/",
-      "premium": true
-    },
-    {
-      "id": "asset-56048922a4b0c54dca19d567",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9b9312f6debe0c1c07ee035e5e29bb51.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-57aa7ec96ae9f8c1d03c0cbe6fb1b72c.jpg",
-      "title": "热带记忆精选1",
-      "category": "nature",
-      "credit": "Pexels / Ali Kazal",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/tropical-beach-view-through-palm-trees-in-phuket-31029378/",
-      "premium": true
-    },
-    {
-      "id": "asset-27116ad8dd092b299a07e538",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-cd87bdd215ca5068a1ba6f993e738f1a.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-b071c9ff1d01ffc52526bfda38bb1186.jpg",
-      "title": "热带记忆动态1",
-      "category": "nature",
-      "credit": "Pexels / Peggy Anke",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/people-walking-on-the-shore-10231737/",
-      "premium": true
-    },
-    {
-      "id": "asset-8aed79e74da532fc063e191a",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-cc99fa8bee9f48d9fdbc5f7683ab78f0.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-f0e2667fc6a343942407f123c6cc8a60.jpg",
-      "title": "热带记忆精选3",
-      "category": "nature",
-      "credit": "Pexels / meleesten ‎",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/tropical-rocky-coast-with-palm-trees-8039336/",
-      "premium": true
-    },
-    {
-      "id": "asset-5938137db22c7dbb1a0d587e",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-cac5b8707bff9acf0bb630856942c43a.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-7cc457d82cea290ec0303da1daf00566.jpg",
-      "title": "热带晴空",
-      "category": "nature",
-      "credit": "Pexels / Asad Photo Maldives",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/clouds-above-sunny-beach-22480990/",
-      "premium": true
-    },
-    {
-      "id": "asset-60e615c62ca76c3338548b56",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-a8e86a0fd304140e290c00290a7b9bd7.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-30659a64a335aef53664aafd4ddbe89d.jpg",
-      "title": "椰林树影",
-      "category": "nature",
-      "credit": "Pexels / CHRISTO SHAJU",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/shadow-of-a-palm-tree-on-the-beach-17634000/",
-      "premium": false
-    },
-    {
-      "id": "asset-78cfbd8d663d088211d17353",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-a7b5c4b2e3c3eda8d6022e11a1db6008.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-fb508e933c941ea91311dd36787b1bf9.jpg",
-      "title": "海岛假日",
-      "category": "nature",
-      "credit": "Pexels / Alexey Demidov",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/photo-of-a-tropical-beach-11006267/",
-      "premium": false
-    },
-    {
-      "id": "asset-12ffcb06e65086d312f98f88",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-c9427b15b5a0b4f8fefbd3971bd0a291.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-4a4b186c442ab71c1633edab7ec931ef.jpg",
-      "title": "热带浅滩",
-      "category": "nature",
-      "credit": "Pexels / Nicolas",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/rocks-on-tropical-beach-13424207/",
-      "premium": false
-    },
-    {
-      "id": "asset-c9274b36e214106dfedf3b64",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-04005788627952a13d77d572afe576db.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-169a4c5dae143842a7f6dff1a55e34e3.jpg",
-      "title": "碧海椰风",
-      "category": "nature",
-      "credit": "Pexels / Peggy Anke",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/a-tropical-island-beach-10432674/",
-      "premium": false
-    },
-    {
-      "id": "asset-b008489e3082c360e239e9e5",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-e3f5c6b8404b10c4efb576adc3045ff7.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-648dc6efd251d5008655bc5b60e0f889.jpg",
-      "title": "棕影海滩",
-      "category": "nature",
-      "credit": "Pexels / Peggy Anke",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/a-palm-tree-in-the-beach-4627340/",
-      "premium": false
-    },
-    {
-      "id": "commons-77587226",
-      "title": "Snow Landscape",
-      "kind": "still",
-      "category": "nature",
-      "credit": "Yosa Buson · Wikimedia Commons",
-      "sourceURL": "https://commons.wikimedia.org/wiki/File:Yosa_Buson_-_Snow_Landscape_-_1997.111_-_Cleveland_Museum_of_Art.tif",
-      "license": "CC0",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/commons-77587226-hq-20261104-thumb.jpg",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/commons-77587226-hq-20261104.jpg",
-      "premium": true
-    },
-    {
-      "id": "commons-51441017",
-      "title": "Winter Silence",
-      "kind": "still",
-      "category": "nature",
-      "credit": "www.Pixel.la Free Stock Photos · Wikimedia Commons",
-      "sourceURL": "https://commons.wikimedia.org/wiki/File:Cold-snow-landscape-nature_(23956950429).jpg",
-      "license": "CC0",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/commons-51441017-hq-20261104-thumb.jpg",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/commons-51441017-hq-20261104.jpg",
-      "premium": true
-    },
-    {
-      "id": "commons-153491654",
-      "title": "Wetterspitzen (Stubaier Alpen)",
-      "kind": "still",
-      "category": "nature",
-      "credit": "Jörg Braukmann · Wikimedia Commons",
-      "sourceURL": "https://commons.wikimedia.org/wiki/File:Wetterspitzen_(Stubaier_Alpen).jpg",
-      "license": "CC0",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/commons-153491654-hq-20261104-thumb.jpg",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/commons-153491654-hq-20261104.jpg",
-      "premium": true
-    },
     {
       "id": "asset-741d5614c1690a0a0faaaf5e",
       "kind": "still",
@@ -564,7 +156,7 @@
       "credit": "Free Nature Stock / CC0",
       "license": "CC0 1.0 公共领域贡献（Free Nature Stock 官方声明 CC0，允许再分发含商用）",
       "sourceURL": "https://freenaturestock.com/video/icy-river-rocks/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-06b63b77f19cde5b53632eaa",
@@ -696,7 +288,7 @@
       "credit": "Pexels / Jolly Lamb",
       "license": "Pexels License（免费商用，无需署名）",
       "sourceURL": "https://www.pexels.com/photo/photograph-of-yellow-maple-leaves-10314310/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-55f97f6352950d18a38e9448",
@@ -1131,7 +723,7 @@
       "credit": "Pexels / Codioful (formerly Gradienta)",
       "license": "Pexels License（免费商用，无需署名）",
       "sourceURL": "https://www.pexels.com/photo/blue-gradient-wallpaper-7130556/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-2401a6c1abc29c606ab260c4",
@@ -1143,7 +735,7 @@
       "credit": "Pexels / Codioful (formerly Gradienta)",
       "license": "Pexels License（免费商用，无需署名）",
       "sourceURL": "https://www.pexels.com/photo/bright-colorful-lights-on-gradient-background-7130467/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-329c5428bc3017e0f1cfb77d",
@@ -1155,7 +747,7 @@
       "credit": "Pexels / oleg  lehnitsky",
       "license": "Pexels License（免费商用，无需署名）",
       "sourceURL": "https://www.pexels.com/video/a-bright-color-wallpaper-8144158/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-ca4576e371bf451f2c6fee3c",
@@ -1167,7 +759,7 @@
       "credit": "Pexels / Eva Bronzini",
       "license": "Pexels License（免费商用，无需署名）",
       "sourceURL": "https://www.pexels.com/video/artsy-background-7639588/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-c7e7c25baf6ee61703faed44",
@@ -1179,7 +771,7 @@
       "credit": "Pexels / Eva Bronzini",
       "license": "Pexels License（免费商用，无需署名）",
       "sourceURL": "https://www.pexels.com/video/video-of-a-blur-violet-7639540/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-4d64b62b6beeb893a0600718",
@@ -1435,7 +1027,7 @@
       "credit": "原创 AI 生成内容（WorkBuddy 生成，本项目自有）",
       "license": "原创生成内容；项目所有者确认可用于 App 分发",
       "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-cb8e2b74f80b30796acbba9f",
@@ -1447,7 +1039,7 @@
       "credit": "原创 AI 生成内容（WorkBuddy 生成，本项目自有）",
       "license": "原创生成内容；项目所有者确认可用于 App 分发",
       "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
+      "premium": true
     },
     {
       "id": "commons-197917900",
@@ -1470,7 +1062,7 @@
         "outputHeight": 2560,
         "upscaled": false
       },
-      "premium": false
+      "premium": true
     },
     {
       "id": "commons-202410686",
@@ -1492,7 +1084,7 @@
         "outputHeight": 3840,
         "upscaled": false
       },
-      "premium": false
+      "premium": true
     },
     {
       "id": "commons-173367376",
@@ -1507,7 +1099,7 @@
       ],
       "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/commons-173367376-thumb.jpg",
       "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/commons-173367376.mp4",
-      "premium": false
+      "premium": true
     },
     {
       "id": "nasa-carina-stars",
@@ -1666,7 +1258,7 @@
       "credit": "Free Nature Stock / CC0",
       "license": "CC0 1.0 公共领域贡献（Free Nature Stock 官方声明 CC0，允许再分发含商用）",
       "sourceURL": "https://freenaturestock.com/video/flying-through-the-stars/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-ef7cc1b43080bd14d6d4e8c5",
@@ -1678,7 +1270,7 @@
       "credit": "Free Nature Stock / CC0",
       "license": "CC0 1.0 公共领域贡献（Free Nature Stock 官方声明 CC0，允许再分发含商用）",
       "sourceURL": "https://freenaturestock.com/video/northern-night-sky-before-dawn/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-ddf3a3181cc099af6238369c",
@@ -1690,7 +1282,7 @@
       "credit": "Free Nature Stock / CC0",
       "license": "CC0 1.0 公共领域贡献（Free Nature Stock 官方声明 CC0，允许再分发含商用）",
       "sourceURL": "https://freenaturestock.com/video/milky-way-pan-over-tree-silhouettes/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-049719533c511af0def0c848",
@@ -1906,7 +1498,7 @@
       "credit": "用户导入",
       "license": "用户确认已获得 App 公开发布授权（小红书来源）",
       "sourceURL": "https://www.xiaohongshu.com/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-e333c4c55a5528d1d001db13",
@@ -2434,6 +2026,414 @@
       "credit": "用户提供 · 美图堡",
       "license": "用户确认已获得 App 公开发布授权",
       "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-df2e1cae311d35bc0b59d992",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-c53e141e530ee5230a69ab7f7bfdacb2.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-b1d25bb8913d113d8a90edd2bda77907.jpg",
+      "title": "Rainy City Lights",
+      "category": "nature",
+      "credit": "suki lee 110686949",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/photo/13857648/",
+      "premium": true
+    },
+    {
+      "id": "asset-c243624803fa76930140b566",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d1e8eb5e345cc1f9a0b276f73a3fb7ce.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-ca0c3cdb3602f42d788316d8f7f837f2.jpg",
+      "title": "Snow Mountain Sky",
+      "category": "nature",
+      "credit": "simone melis 374584734",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/photo/34681476/",
+      "premium": false
+    },
+    {
+      "id": "asset-afeeaaf46c58af3eb40dacb7",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-2f4bfd03e6f20a448425cf2f622219b4.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9387e4d0314ab84b89aa25978b07fec4.jpg",
+      "title": "Golden Petals",
+      "category": "nature",
+      "credit": "psrvsky pi 54155085",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/photo/17155438/",
+      "premium": false
+    },
+    {
+      "id": "asset-06ab79d0ee12bea67f64bab4",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-b96b001d69ae9127046b4c38fb7a0f0d.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-cff79f95e5806008cf45c65c1ba7ec40.jpg",
+      "title": "Lavender Spheres",
+      "category": "abstract",
+      "credit": "neng rina 2160414750",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/photo/40835175/",
+      "premium": true
+    },
+    {
+      "id": "asset-5cb611a8820680d5ed4187be",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-e392d1d1acb23e501c225217dfdc7ac6.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-5db4fdf91b2c063c7ab6f3bedb98d2b3.jpg",
+      "title": "Sunflower in the Breeze",
+      "category": "nature",
+      "credit": "maxandrey",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/photo/1366630/",
+      "premium": false
+    },
+    {
+      "id": "asset-6d552462cd1e6090fb6f7370",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-543a1f54b541df4b02d75a33b20976d5.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d21278ddf0f46189237deab57983741c.jpg",
+      "title": "Red Flower Cluster",
+      "category": "nature",
+      "credit": "ivett",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/photo/33221011/",
+      "premium": false
+    },
+    {
+      "id": "asset-d1b04a11edbaed28d9c7fd1a",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-8527b07804c02937db1cd2013ec95744.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-20ab81f960bb6a20d9e0dc5e4d29fec0.jpg",
+      "title": "Bird in Open Sky",
+      "category": "nature",
+      "credit": "iamiliaafsharpoor",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/photo/29147985/",
+      "premium": false
+    },
+    {
+      "id": "asset-4b5809108dc03742901a9df9",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-705be92fa1836b4067a3c6f0dfa16fc0.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-a88faae84cfa6abda11ba21cfe25f1f9.jpg",
+      "title": "Golden Bloom",
+      "category": "nature",
+      "credit": "hilmiisilak",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/photo/28399058/",
+      "premium": false
+    },
+    {
+      "id": "asset-0e3e158ab97ed0ee62b68848",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-b732b1b77e00015258e22f39f4efcc65.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-812dcb6258ef3b453233e595fc108f97.jpg",
+      "title": "Neon Rain Window",
+      "category": "architecture",
+      "credit": "dpsinghbhullar",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/photo/28993160/",
+      "premium": false
+    },
+    {
+      "id": "asset-10435e5c96f32fbd8b5c49d2",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-12754a7b5fb2fd4e14ce5280e8481874.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-3c6da1b4ae329c42f7139e7c530a403e.jpg",
+      "title": "Emerald Rain Lights",
+      "category": "ocean",
+      "credit": "damir",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/photo/35210722/",
+      "premium": false
+    },
+    {
+      "id": "asset-9178feb02f33ec9b09641f19",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d085c80f5b82a860a6a942d48039a465.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-ed725677a5cd6a7ed519917e305bcd64.jpg",
+      "title": "Squirrel in the Woods",
+      "category": "nature",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/17410513/",
+      "premium": false
+    },
+    {
+      "id": "asset-a0ea528ebc928b52dd80b05d",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-cab9e1f007e2f8a77af21465036a60e6.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-a6d95fa59e990ae4e2553ba706cbcf77.jpg",
+      "title": "Cyan Spark",
+      "category": "abstract",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/17025313/",
+      "premium": true
+    },
+    {
+      "id": "asset-09482485db90b29e989513e8",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-cf194b261d5e48888d44b04bf98bb70a.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-63a5dfb73ec6c623f2b153cc74627af9.jpg",
+      "title": "Iridescent Tunnel",
+      "category": "abstract",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/16888536/",
+      "premium": false
+    },
+    {
+      "id": "asset-ca1588e00077ab39107b2101",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-4ffe3c353e120ff5e8118dbda4610805.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-fec44710e98022bfe644357f27abbd70.jpg",
+      "title": "Violet Smoke",
+      "category": "abstract",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/16565818/",
+      "premium": false
+    },
+    {
+      "id": "asset-3903ca525f3ff8af05a87d0c",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-73aa965ffa4854568634d18d6df60421.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-3df041396865da97b8d4dca5cef7e67d.jpg",
+      "title": "Pink Ribbon",
+      "category": "abstract",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/16548256/",
+      "premium": false
+    },
+    {
+      "id": "asset-98804b25a1f2f129a98968d0",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-c5cad9953835b205a510be232ab0d10e.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-b7b45bd9b0f134ebac0b7ee4caf517d5.jpg",
+      "title": "Golden Sea Sunset",
+      "category": "nature",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/15873690/",
+      "premium": false
+    },
+    {
+      "id": "asset-9707224b3e2cfc8acbaf6cb3",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-c9fbe73c45aae7ec9f6ba9bc644aad22.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-3fd5a5d2b793c961b42025156efc577e.jpg",
+      "title": "Ruby Light Field",
+      "category": "abstract",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/15397364/",
+      "premium": false
+    },
+    {
+      "id": "asset-40fdd11a154e8806121c0b74",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-3ed72905c1e2c4b5e3def6fae44ba0cc.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-fe5f32e8eaf00887bbc8bd4d928447b7.jpg",
+      "title": "Liquid Color",
+      "category": "abstract",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/15358737/",
+      "premium": false
+    },
+    {
+      "id": "asset-90a7936355a3998b2283808a",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-96de9741628b09aa49a2165bd64a9f02.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-a3a1396c10ce197e615bd7da5892acd1.jpg",
+      "title": "Heart Glow",
+      "category": "abstract",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/15305753/",
+      "premium": false
+    },
+    {
+      "id": "asset-03b9984efde352036381fe75",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-55f7f79735db69f534326720aab5c5f3.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-de12d49f22590c8375645c657f067c34.jpg",
+      "title": "Magenta Geometry",
+      "category": "abstract",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/14826086/",
+      "premium": false
+    },
+    {
+      "id": "asset-730b11db8232cbc42a4087a8",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-a4a1940e126fc0d618f1f65c1fec4482.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-e7146d1529999161136adeb7bcc3136a.jpg",
+      "title": "Coral Light",
+      "category": "abstract",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/14813024/",
+      "premium": false
+    },
+    {
+      "id": "asset-25f7895ded3888f037df25a9",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-ec185287d97154d49303bc81f134076e.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-7a31b9c6eb4987948cba914f34378cb2.jpg",
+      "title": "Electric Orb",
+      "category": "abstract",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/14788547/",
+      "premium": false
+    },
+    {
+      "id": "asset-80e2db8a3c8db04e559d6020",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-60cf4422aef4f3f05e3972c2c67a2731.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-c1ae8f10daaae579efa1db9ed085919a.jpg",
+      "title": "Pink Fireworks",
+      "category": "nature",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/14740120/",
+      "premium": false
+    },
+    {
+      "id": "asset-5081bbbf235ffc96e5456281",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d208187f565765248bc3d993c801d5aa.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-b057e8d44b06279e88845458ae3bf33e.jpg",
+      "title": "Sunset Horizon",
+      "category": "nature",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/14692608/",
+      "premium": false
+    },
+    {
+      "id": "asset-042f8fdd76ff3c588addb621",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-425f9d90198b383b9907660b1ec709dd.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-229279a791664e1c0647216cc7931b39.jpg",
+      "title": "Neon Pink Terrain",
+      "category": "abstract",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/14549345/",
+      "premium": false
+    },
+    {
+      "id": "asset-0767a8a2e2103ade73972c20",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-f67adbed236bbde4dcfafa03bc90a797.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-784718a3a3a76eee214927ffe403ce77.jpg",
+      "title": "Dark Shore Breakers",
+      "category": "ocean",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/13940242/",
+      "premium": false
+    },
+    {
+      "id": "asset-3f16671ee9aef3f1fb48b8a4",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-09b7ff5e274e685629fd589e016b8c74.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-27895a92cc7b7d6b4e7d719e30aecfd6.jpg",
+      "title": "Autumn Road Above",
+      "category": "nature",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/13606832/",
+      "premium": false
+    },
+    {
+      "id": "asset-8d2f692f5dc6c3886d35bc58",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-611b8cb94e00e084c739b96b23cf9b56.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-fa131c44eb02c63908fa5ade6e6ad012.jpg",
+      "title": "Rose Fireworks",
+      "category": "nature",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/12871361/",
+      "premium": false
+    },
+    {
+      "id": "asset-bd177be4e0cf6756378152ce",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-275173921fc7e41923f4bc81f3012917.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-df44d1663cc648518374d19b916120e4.jpg",
+      "title": "Turquoise Shoreline",
+      "category": "ocean",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/12339984/",
+      "premium": false
+    },
+    {
+      "id": "asset-524fe865a9f5d8f8b3a45d71",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9b140ac9730933ec82c3b958d0327190.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d58bf71d49bed54e9da62e4ac60e13be.jpg",
+      "title": "Misty Mountain Summit",
+      "category": "mountains",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/12282224/",
+      "premium": false
+    },
+    {
+      "id": "asset-74ccb9df5c717d64a3566c7e",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-16c55d9d5dbb4cba4adaeb45cce92231.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-21a81df40fc8f06f83db97d532a499dd.jpg",
+      "title": "Rolling Hills at Dawn",
+      "category": "mountains",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/10357188/",
+      "premium": false
+    },
+    {
+      "id": "asset-30a1ed127536255cac627983",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-ce74063fb1d6d29557d1be80e86ff559.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-50ebe99236bcc7cfec23661e8938ce8b.jpg",
+      "title": "Ember Flame",
+      "category": "nature",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/9668754/",
+      "premium": false
+    },
+    {
+      "id": "asset-23a21ee8bf3150f6f2d36de8",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-7e5411c31d4ca254476a4203ee82e230.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-ccd0050795efad5b99e582c6259313bd.jpg",
+      "title": "Rain on Glass",
+      "category": "nature",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/6353231/",
+      "premium": false
+    },
+    {
+      "id": "asset-9e49d28040867f063bd1c51a",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9914f98da89d0de99ea3f12ff11f1721.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-fdafb3aa4d471a1ddd0a2e0d26f53b40.jpg",
+      "title": "Night Sky Bloom",
+      "category": "nature",
+      "credit": "Pexels creator",
+      "license": "Uploader confirms App distribution rights",
+      "sourceURL": "https://www.pexels.com/video/14740093/",
       "premium": false
     }
   ]
