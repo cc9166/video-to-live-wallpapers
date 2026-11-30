@@ -1,55 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T13:31:56Z",
+  "updatedAt": "2026-11-30T11:56:39Z",
   "items": [
-    {
-      "id": "asset-741d5614c1690a0a0faaaf5e",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-bd7ecb5f7128d2aa5c9661f3e6721f6b.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-c57bcb405707e513b6a49b64ec91e1a8.jpg",
-      "title": "冬日雾凇",
-      "category": "nature",
-      "credit": "Pexels / Shahid Sultan",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/pristine-snow-covered-landscape-in-winter-35880546/",
-      "premium": true
-    },
-    {
-      "id": "asset-fe1a7e48f01f14b593747e36",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-a0748e6f22fa61fa326798545b8ac778.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-0a50ad73f6106bfe4d5f17d33dc5d600.jpg",
-      "title": "冬雪绵延",
-      "category": "nature",
-      "credit": "Pexels / Antoinette Hürlimann",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/snow-covered-trees-in-serene-winter-landscape-35713204/",
-      "premium": true
-    },
-    {
-      "id": "asset-7cee1d0e44644dffd60ee268",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-4fd1dd96a1a5f7ad12ad500c0ac15e6b.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-f79cd6e2891d786ad9b35b96cf0209b5.jpg",
-      "title": "冰雪初晴",
-      "category": "nature",
-      "credit": "Pexels / Tuğba K.",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/hot-tea-cup-in-scenic-snowy-winter-landscape-35650189/",
-      "premium": true
-    },
-    {
-      "id": "asset-2a82a2955e15514aae854878",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d442863cc8d45513accbb04e99ba9871.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-b37f01f47a33e419db321938dadb958a.jpg",
-      "title": "雪原静美",
-      "category": "nature",
-      "credit": "Pexels / Chalta Phirta",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/snow-covering-tree-and-buildings-in-background-19390783/",
-      "premium": true
-    },
     {
       "id": "asset-d58a79fd679536eac6f18065",
       "kind": "still",
@@ -168,7 +120,7 @@
       "credit": "Free Nature Stock / CC0",
       "license": "CC0 1.0 公共领域贡献（Free Nature Stock 官方声明 CC0，允许再分发含商用）",
       "sourceURL": "https://freenaturestock.com/video/ice-over-river-water/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-582159372e6ae4c42627b45f",
@@ -300,7 +252,7 @@
       "credit": "Pexels / Mathias Reding",
       "license": "Pexels License（免费商用，无需署名）",
       "sourceURL": "https://www.pexels.com/photo/close-up-of-autumn-leaves-on-ground-9709053/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-ed8048a6aa2a692638f6f8ef",
@@ -312,7 +264,7 @@
       "credit": "Pexels / SN.CHE",
       "license": "Pexels License（免费商用，无需署名）",
       "sourceURL": "https://www.pexels.com/video/a-person-holding-a-leaf-in-their-hand-18785485/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-45f2c5249c2fd154f5bcf03f",
@@ -324,7 +276,7 @@
       "credit": "Pexels / Stefanie Jockschat",
       "license": "Pexels License（免费商用，无需署名）",
       "sourceURL": "https://www.pexels.com/video/potsdam-im-herbst-no2-18753492/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-55e44127cceaf50a512e7d23",
@@ -2434,6 +2386,54 @@
       "credit": "Pexels creator",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/video/14740093/",
+      "premium": false
+    },
+    {
+      "id": "asset-009538d167f6c5f4a938ffa2",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d0fa9810a6e1dced683dcc93e4992fd9.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-184bfbe0560c158d52eaddfae144aa14.jpg",
+      "title": "Autumn Canopy",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-7f8907a8acb88a8816a7b2f3",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-c7cb51cda81f337093011e4013c6ee9a.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-c9eb90ee3cbfe62dcb35db450499b964.jpg",
+      "title": "Golden Mountain Haze",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-6e145e911dc2960cb7add260",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-f0bc126cbca84c490aa22fcc9f58d066.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-4330d0fead51f813f8d10b4e3ca9d479.jpg",
+      "title": "Autumn Mountain View",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-5325b9a2afbd12560274d7a0",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-4c42eebe45e7b0a68abe1c89ae88b263.heic",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-7ebbf9f88b255d68ac7dd9475da2b253.jpg",
+      "title": "Winter Sky Canopy",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
       "premium": false
     }
   ]
