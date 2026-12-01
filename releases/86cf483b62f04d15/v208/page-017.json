@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "items": [
+    {
+      "id": "asset-e4e12032c90f978407115bec",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-cfbbc0021e6c704aa0061daac4c11c3a.heic",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-e3da6b941e5dc0666fb53e033d3345bf.jpg",
+      "title": "live0",
+      "category": "nature",
+      "credit": "用户提供",
+      "license": "用户确认可公开发布",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "studioFolder": "nature",
+      "premium": true
+    }
+  ]
+}

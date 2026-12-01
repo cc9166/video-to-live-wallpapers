@@ -736,7 +736,18 @@
           "pt-BR": "Efeito de profundidade",
           "pt-PT": "Efeito de profundidade",
           "ru": "Эффект глубины",
-          "ar": "تأثير العمق"
+          "ar": "تأثير العمق",
+          "he": "אפקט עומק",
+          "hi": "गहराई प्रभाव",
+          "id": "Efek Kedalaman",
+          "ms": "Kesan Kedalaman",
+          "nl": "Diepte-effect",
+          "pl": "Efekt głębi",
+          "sv": "Djupeffekt",
+          "th": "เอฟเฟ็กต์ความลึก",
+          "tr": "Derinlik Efekti",
+          "uk": "Ефект глибини",
+          "vi": "Hiệu ứng chiều sâu"
         },
         "parent": "",
         "legacy": "nature",
@@ -746,6 +757,30 @@
     "mode": "legacy"
   },
   "entries": [
+    {
+      "id": "9a8848ed9b4947d7",
+      "folder": "b4335347bf78",
+      "alsoFolders": [],
+      "catalogID": "asset-4d737b16029d0b71fe0ef43e"
+    },
+    {
+      "id": "9d96bc0033d4477d",
+      "folder": "b4335347bf78",
+      "alsoFolders": [],
+      "catalogID": "asset-7b40ad3670061a5c0c970cdf"
+    },
+    {
+      "id": "e51ccc6dc2554926",
+      "folder": "b4335347bf78",
+      "alsoFolders": [],
+      "catalogID": "asset-c41be6db910fee4004e07d2f"
+    },
+    {
+      "id": "7ece4b8828354428",
+      "folder": "b4335347bf78",
+      "alsoFolders": [],
+      "catalogID": "asset-0406bda2168b2f3c0290b960"
+    },
     {
       "id": "a5d760d0eb464993",
       "folder": "b4335347bf78",
