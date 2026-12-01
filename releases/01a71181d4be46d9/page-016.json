@@ -1,0 +1,109 @@
+{
+  "version": 2,
+  "items": [
+    {
+      "id": "asset-b20e9c9a5f00a6e5f7732d18",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-59ef8c90d6a12d7eb69e792864822a19.heic",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-0775e39d6bab417ccf18a967a5426193.jpg",
+      "title": "image",
+      "category": "abstract",
+      "credit": "用户提供",
+      "license": "用户确认可公开发布",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "studioFolder": "bacf81b32d8a",
+      "premium": false
+    },
+    {
+      "id": "asset-0c8f37cc2eed690696f9115e",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-11041ccfb13b16c54b6bf3ed5f30bb54.heic",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-5cf7116e328fb0663d46890cf4d16087.jpg",
+      "title": "image_X 2",
+      "category": "abstract",
+      "credit": "用户提供",
+      "license": "用户确认可公开发布",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "studioFolder": "abstract",
+      "premium": false
+    },
+    {
+      "id": "asset-7a946904585df6c7d2137303",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-e0fe07b183bc5efa53143d7c471e0c8c.heic",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-c97c71f42796ab5711be37ada75a1a7f.jpg",
+      "title": "image_X 3",
+      "category": "abstract",
+      "credit": "用户提供",
+      "license": "用户确认可公开发布",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "studioFolder": "abstract",
+      "premium": false
+    },
+    {
+      "id": "asset-bf856aaaa07fd3aae77082c4",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-1b1e6b795ffd9a547d04bbac6848e23a.heic",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-1af32d2a42bc6bd7945cb20ad862881a.jpg",
+      "title": "image_X 4",
+      "category": "abstract",
+      "credit": "用户提供",
+      "license": "用户确认可公开发布",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "studioFolder": "abstract",
+      "premium": false
+    },
+    {
+      "id": "asset-5c9b0890ee19853a01e788c8",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-93609413b92e42938c396304589a416a.heic",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-50e62ec1dc58cf8a0f4bb29676749368.jpg",
+      "title": "image_X 5",
+      "category": "minimal",
+      "credit": "用户提供",
+      "license": "用户确认可公开发布",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "studioFolder": "minimal",
+      "premium": false
+    },
+    {
+      "id": "asset-21217152c5fe2e2b8ba12053",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-232543dc0358e2256024a9026446e219.heic",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-e4d9b10037a96b4e3f4a67c5380f6e5c.jpg",
+      "title": "image_X 6",
+      "category": "abstract",
+      "credit": "用户提供",
+      "license": "用户确认可公开发布",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "studioFolder": "abstract",
+      "premium": false
+    },
+    {
+      "id": "asset-1e3671446f6b6a56787c22de",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-7647a4bf58228df83f35d5f93f6a268d.heic",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-39fc96868deac2a88b6b3d4294028d7b.jpg",
+      "title": "image_X 7",
+      "category": "minimal",
+      "credit": "用户提供",
+      "license": "用户确认可公开发布",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "studioFolder": "minimal",
+      "premium": false
+    },
+    {
+      "id": "asset-8fefafe2e1071cb501b6a9e2",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-4f23294be2220c58a6f5c1e208ef8b31.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-05c2146fcd977c3aa289432a9fc10810.jpg",
+      "title": "IMG_1251",
+      "category": "abstract",
+      "credit": "用户提供",
+      "license": "用户确认可公开发布",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "studioFolder": "bacf81b32d8a",
+      "premium": false
+    }
+  ]
+}
