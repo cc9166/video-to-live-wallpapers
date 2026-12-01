@@ -720,11 +720,260 @@
           "uk": "Космос",
           "vi": "Vũ trụ"
         }
+      },
+      {
+        "id": "b4335347bf78",
+        "name": "景深",
+        "names": {
+          "en": "Depth Effect",
+          "zh-Hant": "景深效果",
+          "ja": "深度エフェクト",
+          "ko": "심도 효과",
+          "de": "Tiefeneffekt",
+          "fr": "Effet de profondeur",
+          "es": "Efecto de profundidad",
+          "it": "Effetto profondità",
+          "pt-BR": "Efeito de profundidade",
+          "pt-PT": "Efeito de profundidade",
+          "ru": "Эффект глубины",
+          "ar": "تأثير العمق"
+        },
+        "parent": "",
+        "legacy": "nature",
+        "feature": "depthEffect"
       }
     ],
     "mode": "legacy"
   },
   "entries": [
+    {
+      "id": "f825c2ffd0b24f2f",
+      "folder": "348b2fd372e5",
+      "alsoFolders": [],
+      "catalogID": "asset-6228da98f1af41790d41db42"
+    },
+    {
+      "id": "246746ebbf3143ca",
+      "folder": "bb6a421baa5b",
+      "alsoFolders": [],
+      "catalogID": "asset-5858702f6bbbd42bf4f9a388"
+    },
+    {
+      "id": "391575deb71847bb",
+      "folder": "nature",
+      "alsoFolders": [],
+      "catalogID": "asset-e5d7371444adf48ff627c546"
+    },
+    {
+      "id": "e0badbd3af804529",
+      "folder": "abstract",
+      "alsoFolders": [],
+      "catalogID": "asset-e0c97f8081ce2024f79471e6"
+    },
+    {
+      "id": "3337bc39fee54e9f",
+      "folder": "ocean",
+      "alsoFolders": [],
+      "catalogID": "asset-7c59341cc6aaae09775527a3"
+    },
+    {
+      "id": "ce41a17b1f5143aa",
+      "folder": "ocean",
+      "alsoFolders": [],
+      "catalogID": "asset-ce97820ecdb22212c9e488dd"
+    },
+    {
+      "id": "259bbac0ef024776",
+      "folder": "f155a6a5a1e1",
+      "alsoFolders": [],
+      "catalogID": "asset-15e2ac91c7d7c55b11955696"
+    },
+    {
+      "id": "d740b4320d964b92",
+      "folder": "348b2fd372e5",
+      "alsoFolders": [],
+      "catalogID": "asset-536b4413611f93775942129a"
+    },
+    {
+      "id": "f3ae4ec8b6504d9f",
+      "folder": "abstract",
+      "alsoFolders": [],
+      "catalogID": "asset-cacbc17e5feed32c9b060a9d"
+    },
+    {
+      "id": "17a0490f317a4710",
+      "folder": "f155a6a5a1e1",
+      "alsoFolders": [],
+      "catalogID": "asset-43c90ea2a2479b238b56ab6f"
+    },
+    {
+      "id": "1263a031e6c4454d",
+      "folder": "698a9e9089cd",
+      "alsoFolders": [],
+      "catalogID": "asset-d731c14e1deb27f12e7ce7d5"
+    },
+    {
+      "id": "ca1e3a3905224a83",
+      "folder": "5f5a1f430317",
+      "alsoFolders": [],
+      "catalogID": "asset-0ed88804b68a5bdf8d5a55d4"
+    },
+    {
+      "id": "f95f56bd91a241ff",
+      "folder": "abstract",
+      "alsoFolders": [],
+      "catalogID": "asset-2ab04ee8e3424dedbd92055e"
+    },
+    {
+      "id": "b4ea4b3a44294d22",
+      "folder": "5f5a1f430317",
+      "alsoFolders": [],
+      "catalogID": "asset-ae4187db8bbddb2951be9a4d"
+    },
+    {
+      "id": "d1840dec1c29437f",
+      "folder": "d421f61b2624",
+      "alsoFolders": [],
+      "catalogID": "asset-781de4a0b5833b5bb5c33e5e"
+    },
+    {
+      "id": "f4c8b2830f494f25",
+      "folder": "f155a6a5a1e1",
+      "alsoFolders": [],
+      "catalogID": "asset-4de6b8da363e8a8a9a8351e7"
+    },
+    {
+      "id": "7ea4aed75fe04511",
+      "folder": "5f5a1f430317",
+      "alsoFolders": [],
+      "catalogID": "asset-4d09b54486a6ed3fd4e00756"
+    },
+    {
+      "id": "0170bf29d44f4fe1",
+      "folder": "d421f61b2624",
+      "alsoFolders": [],
+      "catalogID": "asset-97b97213dfed72adf600fb9b"
+    },
+    {
+      "id": "2ffd3a491de348d8",
+      "folder": "abstract",
+      "alsoFolders": [],
+      "catalogID": "asset-b778074fabff68745820a776"
+    },
+    {
+      "id": "06455c306d1d408c",
+      "folder": "d421f61b2624",
+      "alsoFolders": [],
+      "catalogID": "asset-ef3d376092f19b1173d6bab5"
+    },
+    {
+      "id": "a3bce79fcce8474f",
+      "folder": "46393309b7a6",
+      "alsoFolders": [],
+      "catalogID": "asset-14195e6154418cc3c99e33d6"
+    },
+    {
+      "id": "3e9754cb757a46ac",
+      "folder": "nature",
+      "alsoFolders": [],
+      "catalogID": "asset-ea4eb1da80f23a088cb2a0cd"
+    },
+    {
+      "id": "f757d22cd79c4b67",
+      "folder": "abstract",
+      "alsoFolders": [],
+      "catalogID": "asset-118571a88290efab4e993ba5"
+    },
+    {
+      "id": "eebeb86dec144c46",
+      "folder": "46393309b7a6",
+      "alsoFolders": [],
+      "catalogID": "asset-1f92850668937a7fad99c355"
+    },
+    {
+      "id": "5cb2d95450854e40",
+      "folder": "ocean",
+      "alsoFolders": [],
+      "catalogID": "asset-d3338b229ecc6bdaa4932ae3"
+    },
+    {
+      "id": "38e29be5bc5f47fb",
+      "folder": "ca8cae607d72",
+      "alsoFolders": [],
+      "catalogID": "asset-0a96cdafcc7f1ec0228028a6"
+    },
+    {
+      "id": "902d5bfa5d14454a",
+      "folder": "348b2fd372e5",
+      "alsoFolders": [],
+      "catalogID": "asset-e7858484518af80cc54bbbef"
+    },
+    {
+      "id": "eb0cdaa10b6f4492",
+      "folder": "abstract",
+      "alsoFolders": [],
+      "catalogID": "asset-db2840840bba46ce11d143ba"
+    },
+    {
+      "id": "dcf3b67883b04c0b",
+      "folder": "abstract",
+      "alsoFolders": [],
+      "catalogID": "asset-e2c506d5fb9b2574769317bc"
+    },
+    {
+      "id": "34bd807ebc934882",
+      "folder": "348b2fd372e5",
+      "alsoFolders": [],
+      "catalogID": "asset-ec6ba70af6529b0fd8ea666e"
+    },
+    {
+      "id": "79ee08ecc26c4a79",
+      "folder": "d421f61b2624",
+      "alsoFolders": [],
+      "catalogID": "asset-a84705b7915e87293891ca47"
+    },
+    {
+      "id": "315f81f3bbb5425d",
+      "folder": "f155a6a5a1e1",
+      "alsoFolders": [],
+      "catalogID": "asset-f13c78bc6a4ce04969778f5f"
+    },
+    {
+      "id": "1af8f29ab5044759",
+      "folder": "d421f61b2624",
+      "alsoFolders": [],
+      "catalogID": "asset-b44627a5e06769e462b7d884"
+    },
+    {
+      "id": "de5d1557c6754df0",
+      "folder": "abstract",
+      "alsoFolders": [],
+      "catalogID": "asset-907b5657ab882bf027f284df"
+    },
+    {
+      "id": "9ec02b3ab1b441c4",
+      "folder": "abstract",
+      "alsoFolders": [],
+      "catalogID": "asset-9f71883d2bd772997035f92f"
+    },
+    {
+      "id": "6b19f676fb1c48d7",
+      "folder": "abstract",
+      "alsoFolders": [],
+      "catalogID": "asset-357c1f53fa34475ad36b487b"
+    },
+    {
+      "id": "eb0d2d64f79d4b7a",
+      "folder": "nature",
+      "alsoFolders": [],
+      "catalogID": "asset-d9e0c01f44879377a9fdb090"
+    },
+    {
+      "id": "c1c3387b6d054bda",
+      "folder": "ocean",
+      "alsoFolders": [],
+      "catalogID": "asset-cece9fbaa94d702075144779"
+    },
     {
       "id": "a5fbba2f4d2443fe",
       "folder": "f155a6a5a1e1",

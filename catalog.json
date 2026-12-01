@@ -1,466 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T11:56:39Z",
+  "updatedAt": "2026-12-01T03:22:15Z",
   "items": [
-    {
-      "id": "asset-d58a79fd679536eac6f18065",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-2cb2aee0f5a06e09789d8c35d3f042d6.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9219f667649a9fa137521c2519f9989b.jpg",
-      "title": "雪林深处",
-      "category": "nature",
-      "credit": "Pexels / Halil İbrahim Özcan",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/buildings-with-apartments-in-town-in-winter-19279088/",
-      "premium": true
-    },
-    {
-      "id": "asset-60104beee18cecac54252bb1",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-7ee65d8a26a0f95587a0ad7110472922.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-ed7fd66a16184dcf109dae1452a25700.jpg",
-      "title": "冬天精选2",
-      "category": "nature",
-      "credit": "Pexels / Elina Volkova",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/snow-covered-pine-trees-against-clear-blue-sky-36209407/",
-      "premium": true
-    },
-    {
-      "id": "asset-86ca399663cb719c1987b601",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-6b0465d07f3229d30e9de0c116f7af1a.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-746285ec7df3fb5b2dabad777e48a1d1.jpg",
-      "title": "冬天精选1",
-      "category": "nature",
-      "credit": "Pexels / Gizem Gökce",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/serene-snow-covered-winter-forest-landscape-35745687/",
-      "premium": true
-    },
-    {
-      "id": "asset-c3c7b9f815873df4261446a4",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-5c675780d1390a7b0f20121254c9cf08.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-3c77693099983bced10633e55d7c5753.jpg",
-      "title": "冬天精选3",
-      "category": "nature",
-      "credit": "Pexels / mehmet teke",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/close-up-of-snow-covered-branches-in-winter-town-35402384/",
-      "premium": true
-    },
-    {
-      "id": "asset-3afd4cee30837e0ef09ab8c8",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-34c84441cb969230322940d7c3461d02.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-df9d5b90cdd37fd82785f4caa7911022.jpg",
-      "title": "冬天精选4",
-      "category": "nature",
-      "credit": "Pexels / Azeen Shah",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/view-of-a-field-and-trees-at-snowfall-20318968/",
-      "premium": true
-    },
-    {
-      "id": "asset-1aa787255a7a4479dca0881c",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-7887170b4347f984ca1a14400cf41691.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-ed62d9bfef2f47edb3fbb36396f51d93.jpg",
-      "title": "冬天动态1",
-      "category": "nature",
-      "credit": "Pexels / 호랑 이쁜",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/-20049525/",
-      "premium": true
-    },
-    {
-      "id": "asset-756330ddb3d14ed62415a26b",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d9323cf4e99fdd862616624040163e31.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-e9d0595e92cd50a4967e56258200a4a3.jpg",
-      "title": "雪夜松林",
-      "category": "nature",
-      "credit": "Pexels / Magda Ehlers",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/snowy-pathway-in-winter-forest-wonderland-35637028/",
-      "premium": true
-    },
-    {
-      "id": "asset-972bbc7fc04280036bbb7d83",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-887c925a7cb258228f5513f81b22e154.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-245b3d094966a1f4e70e8c3ebdae16c4.jpg",
-      "title": "凛冬之水",
-      "category": "nature",
-      "credit": "Free Nature Stock / CC0",
-      "license": "CC0 1.0 公共领域贡献（Free Nature Stock 官方声明 CC0，允许再分发含商用）",
-      "sourceURL": "https://freenaturestock.com/video/icy-winter-water/",
-      "premium": true
-    },
-    {
-      "id": "asset-3f4fbf9224754d18ccd8a2ec",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d2b810a9749c4ad4539b5459eed130f3.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-c9c5e9823365ebe739e06c1a8c0e5ca5.jpg",
-      "title": "冰河礁石",
-      "category": "nature",
-      "credit": "Free Nature Stock / CC0",
-      "license": "CC0 1.0 公共领域贡献（Free Nature Stock 官方声明 CC0，允许再分发含商用）",
-      "sourceURL": "https://freenaturestock.com/video/icy-river-rocks/",
-      "premium": true
-    },
-    {
-      "id": "asset-06b63b77f19cde5b53632eaa",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-72b9268f3bb77d20efedf634afc7909d.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-683bf6fdcd185ecc3db4138c237ec02b.jpg",
-      "title": "冰封河面",
-      "category": "nature",
-      "credit": "Free Nature Stock / CC0",
-      "license": "CC0 1.0 公共领域贡献（Free Nature Stock 官方声明 CC0，允许再分发含商用）",
-      "sourceURL": "https://freenaturestock.com/video/ice-over-river-water/",
-      "premium": true
-    },
-    {
-      "id": "asset-582159372e6ae4c42627b45f",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-7fc86d1ea08992e5f589aba93e363595.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-64e57fd96bc5c80dbac97e4eea0d50a6.jpg",
-      "title": "雪原静美",
-      "category": "nature",
-      "credit": "Pexels / Bofforss",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/a-white-dog-is-standing-in-the-snow-19642636/",
-      "premium": false
-    },
-    {
-      "id": "asset-d7ae01c2799a139aeb6d4a7a",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-eab6f0b7d7f7ee18520ff017bb3d556c.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-40daeae91b9eb8a7ce1ede76a4713b71.jpg",
-      "title": "雪林深处",
-      "category": "nature",
-      "credit": "Pexels / binary Ego",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/snow-blizzard-14034843/",
-      "premium": false
-    },
-    {
-      "id": "asset-d6d7ccfd78ba1b05e5cbdb15",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-6d6cf5d38bd0cbe83c2df10b5861199c.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-65f0d94f20652791fdbbfbdae5665050.jpg",
-      "title": "冬日雾凇",
-      "category": "nature",
-      "credit": "Pexels / binary Ego",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/car-covered-with-snow-14034822/",
-      "premium": false
-    },
-    {
-      "id": "asset-266245f00f537df2749de012",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-c19a4143e5e961a5d685d60dbdd8bdb2.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-f1f11f7d9b1f591c7601a6d8239cf4bf.jpg",
-      "title": "金秋落叶",
-      "category": "nature",
-      "credit": "Pexels / Christina & Peter",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/golden-autumn-forest-with-vibrant-foliage-40593031/",
-      "premium": true
-    },
-    {
-      "id": "asset-a3b3ee5a951e1da677ee5f1b",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-e9041a4bb1bf16d3441487af829fff6c.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-3289510fb6375686245285274e941c40.jpg",
-      "title": "枫叶飞舞",
-      "category": "nature",
-      "credit": "Pexels / Physical  Pixel",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/vibrant-autumn-foliage-in-a-sunlit-forest-40440495/",
-      "premium": true
-    },
-    {
-      "id": "asset-897dec916b64cbeb9de94f0a",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-3da8849591d770073bdcbadd6cefebb4.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-e2c05088367d8abf5ac69c8739b6534a.jpg",
-      "title": "枫叶之光",
-      "category": "nature",
-      "credit": "Pexels / Ebahir",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/vibrant-autumn-foliage-on-a-rustic-wall-40283694/",
-      "premium": true
-    },
-    {
-      "id": "asset-3469b74eda32969736e6525c",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-e80a2604ed358d232de9a8b75315313c.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-2a0995dc81e8617e58680097e5576832.jpg",
-      "title": "秋色渐浓",
-      "category": "nature",
-      "credit": "Pexels / Griselda Belba",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/autumn-leaves-on-a-concrete-pathway-34735137/",
-      "premium": true
-    },
-    {
-      "id": "asset-495439c0b65a15e15e0dbe54",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-357dfe5c959e015e1b5cf31a956d87ef.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-2feebda20aa95c3bb451ce7ff2558db0.jpg",
-      "title": "秋日暖阳",
-      "category": "nature",
-      "credit": "Pexels / Rahmi Aksöz",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/a-bench-with-leaves-on-it-and-a-leaf-on-the-ground-18594962/",
-      "premium": true
-    },
-    {
-      "id": "asset-12fa63b84a8e7f58a4c35c0e",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-f660eb77569f9726baf326c9f173e211.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-ab1d61dd39c3e4fc27f5f23aa1ca7a11.jpg",
-      "title": "秋日私语",
-      "category": "nature",
-      "credit": "Pexels / Damir K",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/autumn-leaves-on-ground-15864382/",
-      "premium": true
-    },
-    {
-      "id": "asset-8c943067faf9010231f41ca2",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-291dd2d588c1df605da2a736eeef808c.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-cbb5ead7989ca5f95bba35785e1fe4c6.jpg",
-      "title": "暖秋时光",
-      "category": "nature",
-      "credit": "Pexels / Jolly Lamb",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/photograph-of-yellow-maple-leaves-10314310/",
-      "premium": true
-    },
-    {
-      "id": "asset-55f97f6352950d18a38e9448",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-43c7e0b9765fe3378a84392e182fb495.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-728ecc118eb901bb28dfa08ec3c18469.jpg",
-      "title": "金色森林",
-      "category": "nature",
-      "credit": "Pexels / Mathias Reding",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/close-up-of-autumn-leaves-on-ground-9709053/",
-      "premium": true
-    },
-    {
-      "id": "asset-ed8048a6aa2a692638f6f8ef",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-f19d11264f1f202cbebc12cffd3dda83.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d3bd9579b0de8f41dbc5e1d00ccf7a36.jpg",
-      "title": "秋风落叶",
-      "category": "nature",
-      "credit": "Pexels / SN.CHE",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/a-person-holding-a-leaf-in-their-hand-18785485/",
-      "premium": true
-    },
-    {
-      "id": "asset-45f2c5249c2fd154f5bcf03f",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-0f56512db6f35d46dbf3bb049e1c0da4.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-5056a2d16ed623426438d9c373caa2a5.jpg",
-      "title": "金色季节",
-      "category": "nature",
-      "credit": "Pexels / Stefanie Jockschat",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/potsdam-im-herbst-no2-18753492/",
-      "premium": true
-    },
-    {
-      "id": "asset-55e44127cceaf50a512e7d23",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-24262fca65dec5b07751c9157802583f.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-37efb5716119bb91e9410688eb79e8f0.jpg",
-      "title": "秋日微光",
-      "category": "nature",
-      "credit": "Pexels / Theodore W.T.",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/person-walking-at-the-park-14185184/",
-      "premium": false
-    },
-    {
-      "id": "asset-d67615e6b8aa7a0cecc9184b",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-c1cedefabf69dcc0b76ec79ee24347ed.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-681b20f90db2003e73899ad353be8ce8.jpg",
-      "title": "极简精选1",
-      "category": "minimal",
-      "credit": "Pexels / Jakub Zerdzicki",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/abstract-shapes-on-blue-background-18859903/",
-      "premium": true
-    },
-    {
-      "id": "asset-14ac8a7c52a21ee4a834f9d7",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-600934a2a90e1d979f03a728fcd1b694.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-8eff7c524350ac35ed38e184104ef59c.jpg",
-      "title": "极简精选3",
-      "category": "minimal",
-      "credit": "Pexels / Threze Gue",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/monochrome-photo-of-shadow-10072229/",
-      "premium": true
-    },
-    {
-      "id": "asset-7f846d9416d511ed15553468",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-87640599ea44c07a5fdf752eb758a4a6.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-eeac0c39842c71777627802021a752fe.jpg",
-      "title": "极简精选2",
-      "category": "minimal",
-      "credit": "Pexels / Marina M",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/pink-gradient-background-8357145/",
-      "premium": true
-    },
-    {
-      "id": "asset-254e629ded867862599adc9d",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-db67e653f706213b465d403ffc98454c.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-f0709f6c742325f352433804b8d42224.jpg",
-      "title": "极简动态1",
-      "category": "minimal",
-      "credit": "Pexels / KATRIN  BOLOVTSOVA",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/geometric-sculpture-7296333/",
-      "premium": true
-    },
-    {
-      "id": "asset-13b233b4c4c2d938e58327b0",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-91ae1eadac35057cd2e5107c51858378.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-89fb896aa8a883f1510a2ebbfb160cb2.jpg",
-      "title": "极简精选4",
-      "category": "minimal",
-      "credit": "Pexels / 𝗛&𝗖𝗢",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/yellow-building-3068581/",
-      "premium": true
-    },
-    {
-      "id": "dune-light",
-      "title": "Dune Light",
-      "kind": "still",
-      "category": "minimal",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/dune-light.png",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/dune-light.png",
-      "credit": "Video To Live · AI-created artwork",
-      "sourceURL": "https://ccong.xyz/video-to-live/",
-      "license": "Included wallpaper",
-      "premium": false
-    },
-    {
-      "id": "salt-rose",
-      "title": "Salt Rose",
-      "kind": "still",
-      "category": "minimal",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/salt-rose.png",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/salt-rose.png",
-      "credit": "Video To Live · AI-created artwork",
-      "sourceURL": "https://ccong.xyz/video-to-live/",
-      "license": "Included wallpaper",
-      "premium": false
-    },
-    {
-      "id": "commons-65079366",
-      "title": "Snowfall Quiet",
-      "kind": "live",
-      "category": "minimal",
-      "credit": "Extemporalist · Wikimedia Commons",
-      "sourceURL": "https://commons.wikimedia.org/wiki/File:Falling_Powder_overlies_melt-water_flowing_down_Hachey_Creek_in_Myra-Bellevue_Park,_British_Columbia.webm",
-      "license": "CC0",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/commons-65079366-thumb.jpg",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/commons-65079366.mp4",
-      "premium": false
-    },
-    {
-      "id": "commons-151568289",
-      "title": "Lunar Passage",
-      "kind": "live",
-      "category": "minimal",
-      "credit": "NASA's Scientific Visualization Studio - USRA/Ernie Wright, Advocates in Manpower Management, Inc./David Ladd, ADNET Sys · Wikimedia Commons",
-      "sourceURL": "https://commons.wikimedia.org/wiki/File:From_the_Moon_to_the_Earth_(SVS5039_-_moon_to_earth_2160p30).webm",
-      "license": "Public domain",
-      "tags": [
-        "night"
-      ],
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/commons-151568289-thumb.jpg",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/commons-151568289.mp4",
-      "premium": false
-    },
-    {
-      "id": "asset-969f177d0fcce8caff70f71c",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-5fe4fc2c3143c42688c8af3fcb8e3b1f.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-15df2f320e626d11ed85c0b1554aaf7d.jpg",
-      "title": "简之呼吸",
-      "category": "minimal",
-      "credit": "Pexels / Leeloo The First",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/shadow-of-palm-leaves-with-glasses-6945212/",
-      "premium": false
-    },
-    {
-      "id": "asset-a86233acbe994adc6f819cdb",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-3d03d4a3f97600d23ffac9e2fddd482c.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-8aaf3960ffd9e25b4eb160c599257518.jpg",
-      "title": "素色世界精选3",
-      "category": "minimal",
-      "credit": "Pexels / Steve A Johnson",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/pink-and-blue-abstract-painting-25038245/",
-      "premium": true
-    },
-    {
-      "id": "asset-87b4e0c5abf293da624ba01e",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-a83473130050eb5bcc089f379d320f97.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-dd9e6f0a428cd8968210d394358a25ee.jpg",
-      "title": "素色世界精选2",
-      "category": "minimal",
-      "credit": "Pexels / Valeria Nikitina",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/painted-surface-11429036/",
-      "premium": true
-    },
-    {
-      "id": "asset-bc2d4523abdda150a140347b",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-b02f9e989c3dfb56ef571aa0f2a830e9.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-adf2bcd37ae4cdcfe47d539bb0036175.jpg",
-      "title": "素色世界动态2",
-      "category": "minimal",
-      "credit": "Pexels / KATRIN  BOLOVTSOVA",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/geometric-sculptures-7296559/",
-      "premium": true
-    },
-    {
-      "id": "asset-e94db2774e7fe15343a674be",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-78715e8d3de7524345e6879e75db0a19.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-14cb66a2ecc184564e1c3cf7c0af39ef.jpg",
-      "title": "素色世界动态1",
-      "category": "minimal",
-      "credit": "Pexels / KATRIN  BOLOVTSOVA",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/video/geometric-sculptures-7296547/",
-      "premium": true
-    },
     {
       "id": "asset-e7a714451132442e1dfdca84",
       "kind": "still",
@@ -507,7 +48,7 @@
       "credit": "Pexels / Tamanna Rumee",
       "license": "Pexels License（免费商用，无需署名）",
       "sourceURL": "https://www.pexels.com/photo/purple-and-yellow-abstract-painting-8749146/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-cad4ac66518e2a0e114eac7b",
@@ -2002,7 +1543,7 @@
       "credit": "simone melis 374584734",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/photo/34681476/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-afeeaaf46c58af3eb40dacb7",
@@ -2014,7 +1555,7 @@
       "credit": "psrvsky pi 54155085",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/photo/17155438/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-06ab79d0ee12bea67f64bab4",
@@ -2038,7 +1579,7 @@
       "credit": "maxandrey",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/photo/1366630/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-6d552462cd1e6090fb6f7370",
@@ -2050,7 +1591,7 @@
       "credit": "ivett",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/photo/33221011/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-d1b04a11edbaed28d9c7fd1a",
@@ -2062,7 +1603,7 @@
       "credit": "iamiliaafsharpoor",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/photo/29147985/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-4b5809108dc03742901a9df9",
@@ -2146,7 +1687,7 @@
       "credit": "Pexels creator",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/video/16565818/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-3903ca525f3ff8af05a87d0c",
@@ -2170,7 +1711,7 @@
       "credit": "Pexels creator",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/video/15873690/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-9707224b3e2cfc8acbaf6cb3",
@@ -2194,7 +1735,7 @@
       "credit": "Pexels creator",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/video/15358737/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-90a7936355a3998b2283808a",
@@ -2218,7 +1759,7 @@
       "credit": "Pexels creator",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/video/14826086/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-730b11db8232cbc42a4087a8",
@@ -2242,7 +1783,7 @@
       "credit": "Pexels creator",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/video/14788547/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-80e2db8a3c8db04e559d6020",
@@ -2266,7 +1807,7 @@
       "credit": "Pexels creator",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/video/14692608/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-042f8fdd76ff3c588addb621",
@@ -2278,7 +1819,7 @@
       "credit": "Pexels creator",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/video/14549345/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-0767a8a2e2103ade73972c20",
@@ -2290,7 +1831,7 @@
       "credit": "Pexels creator",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/video/13940242/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-3f16671ee9aef3f1fb48b8a4",
@@ -2302,7 +1843,7 @@
       "credit": "Pexels creator",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/video/13606832/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-8d2f692f5dc6c3886d35bc58",
@@ -2362,7 +1903,7 @@
       "credit": "Pexels creator",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/video/9668754/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-23a21ee8bf3150f6f2d36de8",
@@ -2374,7 +1915,7 @@
       "credit": "Pexels creator",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/video/6353231/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-9e49d28040867f063bd1c51a",
@@ -2430,6 +1971,462 @@
       "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-4c42eebe45e7b0a68abe1c89ae88b263.heic",
       "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-7ebbf9f88b255d68ac7dd9475da2b253.jpg",
       "title": "Winter Sky Canopy",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-cece9fbaa94d702075144779",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-87f80e0d472709c5aa677b25680da8cf.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-bb3778f9789e6956f9a956ff1f51012d.jpg",
+      "title": "Underwater Stairs",
+      "category": "ocean",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-d9e0c01f44879377a9fdb090",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-44321c670f5c174bf7a7e6b1b3ca75c4.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d53309496d2ddbc9001c554eea69a7e2.jpg",
+      "title": "Mushroom Forest",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-357c1f53fa34475ad36b487b",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-586d23a1cf40afb20f044c0314caeda2.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-991181111fda412fa9c72387098343c0.jpg",
+      "title": "Pink Gems",
+      "category": "abstract",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": true
+    },
+    {
+      "id": "asset-9f71883d2bd772997035f92f",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-0a269d872190a430ea30965ba711f61f.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-e1baac9ebf3633db515d54864c9f41f7.jpg",
+      "title": "Blue Leopard",
+      "category": "abstract",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": true
+    },
+    {
+      "id": "asset-907b5657ab882bf027f284df",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-5eee1d0f8f170b6649cfa723ac05d756.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-8d341ae2e97d67ab8728046ee9195dab.jpg",
+      "title": "Blue Bubbles",
+      "category": "abstract",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": true
+    },
+    {
+      "id": "asset-b44627a5e06769e462b7d884",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-dd48e11cc07102d4e0ea926973e02dd2.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-2cdeea44b58b8d2fef4162f5c57f6b2f.jpg",
+      "title": "Green Hills",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-f13c78bc6a4ce04969778f5f",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-ffb6249286c400ecb92b5121fd20b23b.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-f5475e2a77b1841ffa822c1069e042b7.jpg",
+      "title": "Christmas House",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-a84705b7915e87293891ca47",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-e85a093ec8c6d4992c3d4bcccf0738d4.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-09c719223fc469d75371cfec73162198.jpg",
+      "title": "Cozy Cafe",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-ec6ba70af6529b0fd8ea666e",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-c3c79f33edbf90176f13fa0e1ab01835.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-2a30c018c7fba53af021dee805e60a83.jpg",
+      "title": "Flower Glow",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-e2c506d5fb9b2574769317bc",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-3cc4e847920085b43c4e9853a7ca81f4.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-8fee593a652d2b318940bd3389e67b94.jpg",
+      "title": "Leopard Pattern",
+      "category": "abstract",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": true
+    },
+    {
+      "id": "asset-db2840840bba46ce11d143ba",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-37d4037a09f5c813d44da2b3486938d4.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-77172633b19bfa84493455adf0bdda23.jpg",
+      "title": "Purple Hearts",
+      "category": "abstract",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": true
+    },
+    {
+      "id": "asset-e7858484518af80cc54bbbef",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-78aafca8843b1071fd114c7725cbed1e.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-31bd9885ddb7629220890aa91796eddd.jpg",
+      "title": "Dark Lilies",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-0a96cdafcc7f1ec0228028a6",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-110deba2f4db4bba9b8c4c08fa515377.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-1c77846590e79d6a40564a6b4a6bc13b.jpg",
+      "title": "Desert Dusk",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-d3338b229ecc6bdaa4932ae3",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-2f6c23e1c9ff13465119863c360a4624.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-ba95d7f6810f8f861ab114d49fb3884b.jpg",
+      "title": "Pink Shore",
+      "category": "ocean",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-1f92850668937a7fad99c355",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-ea989458f00abe70c216b2cfda1df355.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-b4c32187af028317dc0ef9cec3ec4e1f.jpg",
+      "title": "Maple Moon",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-118571a88290efab4e993ba5",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-48250abd7a7d12f6a37b2113d8a3be6d.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-e4c7bd932eaed0a70f6d416692c96b25.jpg",
+      "title": "Good Day",
+      "category": "abstract",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-ea4eb1da80f23a088cb2a0cd",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-af7934078166a0845c4270cac51742e8.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-aba132f5565d8383456b03534689ca9e.jpg",
+      "title": "Forest Waterfall",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-14195e6154418cc3c99e33d6",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-180b3ec27965f30e831c6bd714d11454.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-608bf19fe1ab89d9fdd99428d4c45b81.jpg",
+      "title": "Autumn Patio",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-ef3d376092f19b1173d6bab5",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-8248d504e96cec8c4b2a2bb80a735835.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-88f4c161987e842efbc285260b3a55d3.jpg",
+      "title": "Floral Dream",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-b778074fabff68745820a776",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-fe6a64bbf1772780a50f29b1ef00d90f.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-1cfd714c9f68a8d0c1cbf2a84ae5cedb.jpg",
+      "title": "Colorful Charms",
+      "category": "abstract",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-97b97213dfed72adf600fb9b",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-381ba15b60f539cc2b2f72c1d36e2862.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-16488da5c2324204cf7c4606352f304e.jpg",
+      "title": "Chocolate Cake",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-4d09b54486a6ed3fd4e00756",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-aad947692b16a5e1c8ccf5f010045551.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-82605dc0d78a3a0c39f0b9ce1714f0f6.jpg",
+      "title": "Pastel Cats",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-4de6b8da363e8a8a9a8351e7",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d44787ff65a4296bed04b736ab58d0ee.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-f4400e183471abf88dd5c1a7ad808301.jpg",
+      "title": "Snowy Village",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-781de4a0b5833b5bb5c33e5e",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-5a59faa2aea8fc2e9f4229651ab569a9.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-2c7f0f29461580661b968f3d3cbcd0aa.jpg",
+      "title": "Quiet Road",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-ae4187db8bbddb2951be9a4d",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-0b75598f2d9e44a44a063c80f3e55f5f.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-8c9f6b26a8366c22839dc229e6870aee.jpg",
+      "title": "Birthday Cat",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-2ab04ee8e3424dedbd92055e",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-dadfd691724fcbf4017c4e07955462ea.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-165ffd1285f9a33155be194183c318ea.jpg",
+      "title": "Pink Pearls",
+      "category": "abstract",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-0ed88804b68a5bdf8d5a55d4",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-64e72910ce9fd7cd6ea5c5da085c3718.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-5a91795adfab587c514f7bfb90d394e9.jpg",
+      "title": "Little Friend",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-d731c14e1deb27f12e7ce7d5",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d5527755abbb569a5653475db7b444da.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-71af3e69e633a8605d83ffd03133cffc.jpg",
+      "title": "Flowers on Water",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-43c90ea2a2479b238b56ab6f",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-fe5e120828e1e0441f18b56f6c38ecce.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-3a69e382af358b3117db6d436d316c60.jpg",
+      "title": "Snowy Cabin",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-cacbc17e5feed32c9b060a9d",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9c61cedab6e6586542a74d1bda01c19b.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-db90feac7959987db30405bc00e75705.jpg",
+      "title": "Orchid Pattern",
+      "category": "abstract",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-536b4413611f93775942129a",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-1f89d0428b9c0ba3b6659cc1c0242bbb.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-2a15b115d7cfadb0bf00704010354090.jpg",
+      "title": "Lilies at Night",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-15e2ac91c7d7c55b11955696",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-3fa4943e0f285aea6c563af732dda2a4.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-f51e46e36de794a8b86d3659d5ff85f7.jpg",
+      "title": "Pink Christmas Room",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-ce97820ecdb22212c9e488dd",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d59d976ee17f4ddd2428c02884211f5c.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-827aca389c4de67e2a6b748641cf041e.jpg",
+      "title": "Blue Reef",
+      "category": "ocean",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-7c59341cc6aaae09775527a3",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-de5d51618c677c27e0498f792446a94d.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-15b8d1a10b726d90dcd4bb02522b8e8c.jpg",
+      "title": "Calm Horizon",
+      "category": "ocean",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-e0c97f8081ce2024f79471e6",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-626726f5bbeefd5cb391aab32260f883.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-b4c6783468215d8d8e8e9d07ddada4d7.jpg",
+      "title": "Giraffe Pattern",
+      "category": "abstract",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-e5d7371444adf48ff627c546",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d777e710d9bf747cec13a31c0dec0bcb.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-dbf23c41a3bc21bb5d77199270b02df6.jpg",
+      "title": "Rose Mist Forest",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-5858702f6bbbd42bf4f9a388",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-56f9caa3e20fc636c43bdc115b4b0c4c.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-23d07facb4c636ace6ba0e54141e6f77.jpg",
+      "title": "Soft Curves",
+      "category": "minimal",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-6228da98f1af41790d41db42",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-4929ba827e082fca3128e10585076120.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-634401b3b9abd5778b2a364c561985fa.jpg",
+      "title": "Blossoms in Pink",
       "category": "nature",
       "credit": "Uploaded by owner",
       "license": "Owner confirmed permission for app distribution",
