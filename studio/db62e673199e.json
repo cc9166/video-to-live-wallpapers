@@ -948,18 +948,6 @@
       "catalogID": "asset-730b11db8232cbc42a4087a8"
     },
     {
-      "id": "7f342ba8b8114ff6",
-      "folder": "ocean",
-      "alsoFolders": [],
-      "catalogID": "asset-ffdea73346529a390cc71b45"
-    },
-    {
-      "id": "726317c4986849d7",
-      "folder": "46393309b7a6",
-      "alsoFolders": [],
-      "catalogID": "asset-7acd08dcddf4e3ebbd23706b"
-    },
-    {
       "id": "7c6c03fc315e4193",
       "folder": "abstract",
       "alsoFolders": [],
@@ -1032,24 +1020,6 @@
       "catalogID": "asset-7b40ad3670061a5c0c970cdf"
     },
     {
-      "id": "2b923aa25e2046df",
-      "folder": "46393309b7a6",
-      "alsoFolders": [],
-      "catalogID": "asset-fcd70d0d5da2f23f967442bc"
-    },
-    {
-      "id": "a151cf2141484cb0",
-      "folder": "5f5a1f430317",
-      "alsoFolders": [],
-      "catalogID": "asset-8bd52c097ccfd3c35e863fa8"
-    },
-    {
-      "id": "0d66a5579ea54d2c",
-      "folder": "348b2fd372e5",
-      "alsoFolders": [],
-      "catalogID": "asset-5f955ebae571760a872f0613"
-    },
-    {
       "id": "f563e7b02fb74c9e",
       "folder": "5dba13173dd1",
       "alsoFolders": [],
@@ -1068,22 +1038,10 @@
       "catalogID": "asset-c656dde4a9c6d7211f4f6bcf"
     },
     {
-      "id": "435d3dd949744fa8",
-      "folder": "46393309b7a6",
-      "alsoFolders": [],
-      "catalogID": "asset-449fcae8681ebece9f427445"
-    },
-    {
       "id": "9f4fad7ac6df4d66",
       "folder": "5dba13173dd1",
       "alsoFolders": [],
       "catalogID": "asset-5eafe013dbfb4a4da1a1d574"
-    },
-    {
-      "id": "d44b5a463feb4519",
-      "folder": "5f5a1f430317",
-      "alsoFolders": [],
-      "catalogID": "asset-3a004d3e14b0a8cc76434785"
     },
     {
       "id": "d435931fe2f246d2",

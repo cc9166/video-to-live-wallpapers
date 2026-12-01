@@ -1,7 +1,91 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T08:34:07Z",
+  "updatedAt": "2026-12-01T11:46:07Z",
   "items": [
+    {
+      "id": "asset-254e629ded867862599adc9d",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-db67e653f706213b465d403ffc98454c.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-f0709f6c742325f352433804b8d42224.jpg",
+      "title": "极简动态1",
+      "category": "minimal",
+      "credit": "Pexels / KATRIN  BOLOVTSOVA",
+      "license": "Pexels License（免费商用，无需署名）",
+      "sourceURL": "https://www.pexels.com/video/geometric-sculpture-7296333/",
+      "premium": false
+    },
+    {
+      "id": "asset-13b233b4c4c2d938e58327b0",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-91ae1eadac35057cd2e5107c51858378.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-89fb896aa8a883f1510a2ebbfb160cb2.jpg",
+      "title": "极简精选4",
+      "category": "minimal",
+      "credit": "Pexels / 𝗛&𝗖𝗢",
+      "license": "Pexels License（免费商用，无需署名）",
+      "sourceURL": "https://www.pexels.com/photo/yellow-building-3068581/",
+      "premium": false
+    },
+    {
+      "id": "dune-light",
+      "title": "Dune Light",
+      "kind": "still",
+      "category": "minimal",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/dune-light.png",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/dune-light.png",
+      "credit": "Video To Live · AI-created artwork",
+      "sourceURL": "https://ccong.xyz/video-to-live/",
+      "license": "Included wallpaper",
+      "premium": false
+    },
+    {
+      "id": "salt-rose",
+      "title": "Salt Rose",
+      "kind": "still",
+      "category": "minimal",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/salt-rose.png",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/salt-rose.png",
+      "credit": "Video To Live · AI-created artwork",
+      "sourceURL": "https://ccong.xyz/video-to-live/",
+      "license": "Included wallpaper",
+      "premium": false
+    },
+    {
+      "id": "asset-969f177d0fcce8caff70f71c",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-5fe4fc2c3143c42688c8af3fcb8e3b1f.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-15df2f320e626d11ed85c0b1554aaf7d.jpg",
+      "title": "简之呼吸",
+      "category": "minimal",
+      "credit": "Pexels / Leeloo The First",
+      "license": "Pexels License（免费商用，无需署名）",
+      "sourceURL": "https://www.pexels.com/video/shadow-of-palm-leaves-with-glasses-6945212/",
+      "premium": false
+    },
+    {
+      "id": "asset-a86233acbe994adc6f819cdb",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-3d03d4a3f97600d23ffac9e2fddd482c.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-8aaf3960ffd9e25b4eb160c599257518.jpg",
+      "title": "素色世界精选3",
+      "category": "abstract",
+      "credit": "Pexels / Steve A Johnson",
+      "license": "Pexels License（免费商用，无需署名）",
+      "sourceURL": "https://www.pexels.com/photo/pink-and-blue-abstract-painting-25038245/",
+      "premium": false
+    },
+    {
+      "id": "asset-87b4e0c5abf293da624ba01e",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-a83473130050eb5bcc089f379d320f97.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-dd9e6f0a428cd8968210d394358a25ee.jpg",
+      "title": "素色世界精选2",
+      "category": "minimal",
+      "credit": "Pexels / Valeria Nikitina",
+      "license": "Pexels License（免费商用，无需署名）",
+      "sourceURL": "https://www.pexels.com/photo/painted-surface-11429036/",
+      "premium": false
+    },
     {
       "id": "asset-bc2d4523abdda150a140347b",
       "kind": "live",
@@ -2242,66 +2326,6 @@
       "premium": false
     },
     {
-      "id": "asset-3a004d3e14b0a8cc76434785",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-2d544ce9e268d1040f2956be7e3cdad9.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-4d4ee4e5f1054bfee2fc3fad559ad04d.jpg",
-      "title": "Underwater Friend · Photo Motion",
-      "category": "nature",
-      "credit": "Uploaded by owner",
-      "license": "Owner confirmed permission for app distribution",
-      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
-    },
-    {
-      "id": "asset-449fcae8681ebece9f427445",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-527641508af32572423e3a188e07e22f.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9d7b39218b11658a719a8ea4de39099b.jpg",
-      "title": "Red Leaves · Photo Motion",
-      "category": "nature",
-      "credit": "Uploaded by owner",
-      "license": "Owner confirmed permission for app distribution",
-      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
-    },
-    {
-      "id": "asset-5f955ebae571760a872f0613",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-7659fd38ea2b7326990bd416bf784da4.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-00375297aa5a8573979500fecec93e0d.jpg",
-      "title": "Flame Rose · Photo Motion",
-      "category": "nature",
-      "credit": "Uploaded by owner",
-      "license": "Owner confirmed permission for app distribution",
-      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
-    },
-    {
-      "id": "asset-8bd52c097ccfd3c35e863fa8",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-6c23a9d178de09c829c615d477959042.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-422f478884366c00d90399500bd69c58.jpg",
-      "title": "Cartoon Friend · Photo Motion",
-      "category": "nature",
-      "credit": "Uploaded by owner",
-      "license": "Owner confirmed permission for app distribution",
-      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
-    },
-    {
-      "id": "asset-fcd70d0d5da2f23f967442bc",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-6a200e6aa71ef34e7011443be73b8104.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9c7496d637c26425b4af601a8ac23711.jpg",
-      "title": "Autumn Walk · Photo Motion",
-      "category": "nature",
-      "credit": "Uploaded by owner",
-      "license": "Owner confirmed permission for app distribution",
-      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
-    },
-    {
       "id": "asset-9178feb02f33ec9b09641f19",
       "kind": "live",
       "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d085c80f5b82a860a6a942d48039a465.mp4",
@@ -2336,30 +2360,6 @@
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/video/17025313/",
       "premium": true
-    },
-    {
-      "id": "asset-7acd08dcddf4e3ebbd23706b",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-87a0806cf1f3ed2812a4562e2066be2f.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-f1c16a9680cc6a510e0aa11c2366c667.jpg",
-      "title": "Autumn Canopy · Photo Motion",
-      "category": "nature",
-      "credit": "Uploaded by owner",
-      "license": "Owner confirmed permission for app distribution",
-      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
-    },
-    {
-      "id": "asset-ffdea73346529a390cc71b45",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-b86eb55b1e20267b41a87de3537bff3b.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-2cb9de095fd946fa4b9e83b78b05eb24.jpg",
-      "title": "Blue Ocean · Photo Motion",
-      "category": "ocean",
-      "credit": "Uploaded by owner",
-      "license": "Owner confirmed permission for app distribution",
-      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
     },
     {
       "id": "asset-730b11db8232cbc42a4087a8",
