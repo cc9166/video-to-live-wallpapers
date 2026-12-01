@@ -1,7 +1,91 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T04:57:22Z",
+  "updatedAt": "2026-12-01T06:25:45Z",
   "items": [
+    {
+      "id": "asset-72dc3695d7a623943f157ce7",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9bcfb3fba7442ee837f118bad862a224.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-927491037d4f18f9f5d1872d0dacecdf.jpg",
+      "title": "奶白柔光",
+      "category": "minimal",
+      "credit": "Pexels / Polina ⠀",
+      "license": "Pexels License（免费商用，无需署名）",
+      "sourceURL": "https://www.pexels.com/photo/gray-and-pink-abstract-painting-6108947/",
+      "premium": false
+    },
+    {
+      "id": "asset-e1cd2d6dad5c4aed54ccf71e",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-75a2256ddffb4ef2c4ab7f6be041ab35.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-08837d8b545375a267d7f3cf9de9469e.jpg",
+      "title": "浅色呼吸",
+      "category": "minimal",
+      "credit": "Pexels / Alexander Grey",
+      "license": "Pexels License（免费商用，无需署名）",
+      "sourceURL": "https://www.pexels.com/photo/photo-of-colorful-art-materials-4219291/",
+      "premium": false
+    },
+    {
+      "id": "asset-388679357ce98da7d77c4ee2",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-479be1edd594aef03b41df5673be9f50.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-8e4cf9eb6ad054d1e13f68d461e00b46.jpg",
+      "title": "素色之境",
+      "category": "minimal",
+      "credit": "Pexels / Alex J. Reed",
+      "license": "Pexels License（免费商用，无需署名）",
+      "sourceURL": "https://www.pexels.com/photo/selective-focus-photography-of-plastic-cases-244028/",
+      "premium": false
+    },
+    {
+      "id": "asset-2f8075d95af2b5c9568c78d6",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-7e16c9c63fb432aeb5ac3ae5534c2a76.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-21878bdd5537e2736e44a7e352380096.jpg",
+      "title": "柔光过渡",
+      "category": "abstract",
+      "credit": "Pexels / Landiva  Weber",
+      "license": "Pexels License（免费商用，无需署名）",
+      "sourceURL": "https://www.pexels.com/photo/vibrant-abstract-color-gradient-art-29915900/",
+      "premium": false
+    },
+    {
+      "id": "asset-13827bea4de4e3489b63184a",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-890766f6d6c718ee24547f4508612184.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d529d51539bedd5a7c3d531d53dd6280.jpg",
+      "title": "色彩交织",
+      "category": "abstract",
+      "credit": "Pexels / REFARGOTOHP",
+      "license": "Pexels License（免费商用，无需署名）",
+      "sourceURL": "https://www.pexels.com/photo/circles-with-gradients-8961542/",
+      "premium": false
+    },
+    {
+      "id": "asset-45a3f8a8bb206cb79b321b54",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-02e29da2e8002dc38caa41c972956e22.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-230ae0bd9d731c42f253f8b55373ba9f.jpg",
+      "title": "流光渐变",
+      "category": "abstract",
+      "credit": "Pexels / Codioful (formerly Gradienta)",
+      "license": "Pexels License（免费商用，无需署名）",
+      "sourceURL": "https://www.pexels.com/photo/dark-colorful-lights-on-abstract-background-7130481/",
+      "premium": false
+    },
+    {
+      "id": "asset-0a9966ab46564e199df65524",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-423dbacc63d9f54455e7008cd7a0922b.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-2a6ab413f48ccd6e375926e0fefdb47d.jpg",
+      "title": "渐变精选3",
+      "category": "abstract",
+      "credit": "Pexels / Ann Hannes",
+      "license": "Pexels License（免费商用，无需署名）",
+      "sourceURL": "https://www.pexels.com/photo/close-up-of-rough-wall-20387209/",
+      "premium": false
+    },
     {
       "id": "asset-c0c1c71a595c16a1a0203604",
       "kind": "still",
@@ -1798,18 +1882,6 @@
       "premium": true
     },
     {
-      "id": "asset-7f8907a8acb88a8816a7b2f3",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-c7cb51cda81f337093011e4013c6ee9a.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-c9eb90ee3cbfe62dcb35db450499b964.jpg",
-      "title": "Golden Mountain Haze",
-      "category": "nature",
-      "credit": "Uploaded by owner",
-      "license": "Owner confirmed permission for app distribution",
-      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": true
-    },
-    {
       "id": "asset-6e145e911dc2960cb7add260",
       "kind": "still",
       "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-f0bc126cbca84c490aa22fcc9f58d066.jpg",
@@ -1832,18 +1904,6 @@
       "license": "Owner confirmed permission for app distribution",
       "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
       "premium": true
-    },
-    {
-      "id": "asset-cece9fbaa94d702075144779",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-87f80e0d472709c5aa677b25680da8cf.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-bb3778f9789e6956f9a956ff1f51012d.jpg",
-      "title": "Underwater Stairs",
-      "category": "ocean",
-      "credit": "Uploaded by owner",
-      "license": "Owner confirmed permission for app distribution",
-      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
     },
     {
       "id": "asset-d9e0c01f44879377a9fdb090",
@@ -1978,18 +2038,6 @@
       "premium": false
     },
     {
-      "id": "asset-0a96cdafcc7f1ec0228028a6",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-110deba2f4db4bba9b8c4c08fa515377.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-1c77846590e79d6a40564a6b4a6bc13b.jpg",
-      "title": "Desert Dusk",
-      "category": "nature",
-      "credit": "Uploaded by owner",
-      "license": "Owner confirmed permission for app distribution",
-      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
-    },
-    {
       "id": "asset-d3338b229ecc6bdaa4932ae3",
       "kind": "still",
       "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-2f6c23e1c9ff13465119863c360a4624.jpg",
@@ -2007,30 +2055,6 @@
       "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-ea989458f00abe70c216b2cfda1df355.jpg",
       "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-b4c32187af028317dc0ef9cec3ec4e1f.jpg",
       "title": "Maple Moon",
-      "category": "nature",
-      "credit": "Uploaded by owner",
-      "license": "Owner confirmed permission for app distribution",
-      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
-    },
-    {
-      "id": "asset-118571a88290efab4e993ba5",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-48250abd7a7d12f6a37b2113d8a3be6d.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-e4c7bd932eaed0a70f6d416692c96b25.jpg",
-      "title": "Good Day",
-      "category": "abstract",
-      "credit": "Uploaded by owner",
-      "license": "Owner confirmed permission for app distribution",
-      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
-    },
-    {
-      "id": "asset-ea4eb1da80f23a088cb2a0cd",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-af7934078166a0845c4270cac51742e8.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-aba132f5565d8383456b03534689ca9e.jpg",
-      "title": "Forest Waterfall",
       "category": "nature",
       "credit": "Uploaded by owner",
       "license": "Owner confirmed permission for app distribution",
@@ -2103,18 +2127,6 @@
       "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d44787ff65a4296bed04b736ab58d0ee.jpg",
       "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-f4400e183471abf88dd5c1a7ad808301.jpg",
       "title": "Snowy Village",
-      "category": "nature",
-      "credit": "Uploaded by owner",
-      "license": "Owner confirmed permission for app distribution",
-      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
-    },
-    {
-      "id": "asset-781de4a0b5833b5bb5c33e5e",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-5a59faa2aea8fc2e9f4229651ab569a9.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-2c7f0f29461580661b968f3d3cbcd0aa.jpg",
-      "title": "Quiet Road",
       "category": "nature",
       "credit": "Uploaded by owner",
       "license": "Owner confirmed permission for app distribution",
@@ -2212,18 +2224,6 @@
       "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-f51e46e36de794a8b86d3659d5ff85f7.jpg",
       "title": "Pink Christmas Room",
       "category": "nature",
-      "credit": "Uploaded by owner",
-      "license": "Owner confirmed permission for app distribution",
-      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
-    },
-    {
-      "id": "asset-ce97820ecdb22212c9e488dd",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d59d976ee17f4ddd2428c02884211f5c.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-827aca389c4de67e2a6b748641cf041e.jpg",
-      "title": "Blue Reef",
-      "category": "ocean",
       "credit": "Uploaded by owner",
       "license": "Owner confirmed permission for app distribution",
       "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
