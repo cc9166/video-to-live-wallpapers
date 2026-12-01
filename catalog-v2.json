@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T04:25:41Z",
-  "release": "f3a5c5a2f9e944a1",
+  "updatedAt": "2026-12-01T04:37:07Z",
+  "release": "049ac544d2524174",
   "total": 636,
   "categories": [
     {
@@ -795,37 +795,11 @@
         "still": 0,
         "live": 11
       }
-    },
-    {
-      "id": "b4335347bf78",
-      "name": "景深",
-      "names": {
-        "en": "Depth Effect",
-        "zh-Hant": "景深效果",
-        "ja": "深度エフェクト",
-        "ko": "심도 효과",
-        "de": "Tiefeneffekt",
-        "fr": "Effet de profondeur",
-        "es": "Efecto de profundidad",
-        "it": "Effetto profondità",
-        "pt-BR": "Efeito de profundidade",
-        "pt-PT": "Efeito de profundidade",
-        "ru": "Эффект глубины",
-        "ar": "تأثير العمق"
-      },
-      "parent": "",
-      "legacy": "nature",
-      "feature": "depthEffect",
-      "order": 22,
-      "counts": {
-        "still": 0,
-        "live": 0
-      }
     }
   ],
   "pages": [
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/f3a5c5a2f9e944a1/page-001.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/049ac544d2524174/page-001.json",
       "count": 40,
       "folders": [
         "348b2fd372e5",
@@ -934,7 +908,7 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/f3a5c5a2f9e944a1/page-002.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/049ac544d2524174/page-002.json",
       "count": 40,
       "folders": [
         "",
@@ -1044,7 +1018,7 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/f3a5c5a2f9e944a1/page-003.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/049ac544d2524174/page-003.json",
       "count": 40,
       "folders": [
         "348b2fd372e5",
@@ -1092,7 +1066,7 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/f3a5c5a2f9e944a1/page-004.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/049ac544d2524174/page-004.json",
       "count": 40,
       "folders": [
         "62ed5f5ace8f",
@@ -1133,7 +1107,7 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/f3a5c5a2f9e944a1/page-005.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/049ac544d2524174/page-005.json",
       "count": 40,
       "folders": [
         "6096c04c2bfd",
@@ -1195,7 +1169,7 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/f3a5c5a2f9e944a1/page-006.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/049ac544d2524174/page-006.json",
       "count": 40,
       "folders": [
         "46393309b7a6",
@@ -1252,7 +1226,7 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/f3a5c5a2f9e944a1/page-007.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/049ac544d2524174/page-007.json",
       "count": 40,
       "folders": [
         "698a9e9089cd",
@@ -1297,7 +1271,7 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/f3a5c5a2f9e944a1/page-008.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/049ac544d2524174/page-008.json",
       "count": 40,
       "folders": [
         "a2860fd76eea",
@@ -1343,7 +1317,7 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/f3a5c5a2f9e944a1/page-009.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/049ac544d2524174/page-009.json",
       "count": 40,
       "folders": [
         "88c51cba0a63",
@@ -1383,7 +1357,7 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/f3a5c5a2f9e944a1/page-010.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/049ac544d2524174/page-010.json",
       "count": 40,
       "folders": [
         "mountains",
@@ -1412,7 +1386,7 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/f3a5c5a2f9e944a1/page-011.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/049ac544d2524174/page-011.json",
       "count": 40,
       "folders": [
         "348b2fd372e5",
@@ -1463,7 +1437,7 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/f3a5c5a2f9e944a1/page-012.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/049ac544d2524174/page-012.json",
       "count": 40,
       "folders": [
         "5f5a1f430317",
@@ -1492,7 +1466,7 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/f3a5c5a2f9e944a1/page-013.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/049ac544d2524174/page-013.json",
       "count": 40,
       "folders": [
         "d421f61b2624"
@@ -1509,7 +1483,7 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/f3a5c5a2f9e944a1/page-014.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/049ac544d2524174/page-014.json",
       "count": 40,
       "folders": [
         "d421f61b2624"
@@ -1526,7 +1500,7 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/f3a5c5a2f9e944a1/page-015.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/049ac544d2524174/page-015.json",
       "count": 40,
       "folders": [
         "d421f61b2624"
@@ -1543,7 +1517,7 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/f3a5c5a2f9e944a1/page-016.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/049ac544d2524174/page-016.json",
       "count": 36,
       "folders": [
         "abstract",
