@@ -1,151 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T03:22:15Z",
+  "updatedAt": "2026-12-01T04:25:41Z",
   "items": [
-    {
-      "id": "asset-e7a714451132442e1dfdca84",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9a3ba8c8ba2fa226387ea310e6a0074d.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-f73f10d57e6a173102f9507c30590d9d.jpg",
-      "title": "素色世界精选4",
-      "category": "minimal",
-      "credit": "Pexels / Polina ⠀",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/a-close-up-shot-of-an-abstract-painting-6108841/",
-      "premium": true
-    },
-    {
-      "id": "asset-98f8400cf5600bf04b348839",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-23346c51e1252b1f165ebb482e612686.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-cc606d05494ddb5bfc1bdec62bb1e36a.jpg",
-      "title": "素色世界精选1",
-      "category": "minimal",
-      "credit": "Pexels / kaboompics",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/painted-wall-surface-4710928/",
-      "premium": true
-    },
-    {
-      "id": "asset-780ef2b20912c578e8e95618",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-b1b8943225d7ce38e6f76baffddb4238.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9bb0a12662d64fcf9e51627146325048.jpg",
-      "title": "素净时光",
-      "category": "minimal",
-      "credit": "Pexels / Steve A Johnson",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/canvas-on-white-wall-24600252/",
-      "premium": true
-    },
-    {
-      "id": "asset-c3a34c8a6829e11b733d9512",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-6c3cf9058b57ae34693ff930911f21af.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-204f39d371b4bbcaa9f4d71208dd5384.jpg",
-      "title": "奶油云朵",
-      "category": "minimal",
-      "credit": "Pexels / Tamanna Rumee",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/purple-and-yellow-abstract-painting-8749146/",
-      "premium": true
-    },
-    {
-      "id": "asset-cad4ac66518e2a0e114eac7b",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-b1bc0c80741a76f97a807d50c79c91e5.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-38815355f3c5bd5279c23a4ad94c227d.jpg",
-      "title": "柔雾裸色",
-      "category": "minimal",
-      "credit": "Pexels / Eva Bronzini",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/close-up-photo-of-white-blank-paper-7967943/",
-      "premium": false
-    },
-    {
-      "id": "asset-72dc3695d7a623943f157ce7",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9bcfb3fba7442ee837f118bad862a224.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-927491037d4f18f9f5d1872d0dacecdf.jpg",
-      "title": "奶白柔光",
-      "category": "minimal",
-      "credit": "Pexels / Polina ⠀",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/gray-and-pink-abstract-painting-6108947/",
-      "premium": false
-    },
-    {
-      "id": "asset-e1cd2d6dad5c4aed54ccf71e",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-75a2256ddffb4ef2c4ab7f6be041ab35.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-08837d8b545375a267d7f3cf9de9469e.jpg",
-      "title": "浅色呼吸",
-      "category": "minimal",
-      "credit": "Pexels / Alexander Grey",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/photo-of-colorful-art-materials-4219291/",
-      "premium": false
-    },
-    {
-      "id": "asset-388679357ce98da7d77c4ee2",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-479be1edd594aef03b41df5673be9f50.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-8e4cf9eb6ad054d1e13f68d461e00b46.jpg",
-      "title": "素色之境",
-      "category": "minimal",
-      "credit": "Pexels / Alex J. Reed",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/selective-focus-photography-of-plastic-cases-244028/",
-      "premium": false
-    },
-    {
-      "id": "asset-2f8075d95af2b5c9568c78d6",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-7e16c9c63fb432aeb5ac3ae5534c2a76.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-21878bdd5537e2736e44a7e352380096.jpg",
-      "title": "柔光过渡",
-      "category": "abstract",
-      "credit": "Pexels / Landiva  Weber",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/vibrant-abstract-color-gradient-art-29915900/",
-      "premium": true
-    },
-    {
-      "id": "asset-13827bea4de4e3489b63184a",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-890766f6d6c718ee24547f4508612184.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d529d51539bedd5a7c3d531d53dd6280.jpg",
-      "title": "色彩交织",
-      "category": "abstract",
-      "credit": "Pexels / REFARGOTOHP",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/circles-with-gradients-8961542/",
-      "premium": true
-    },
-    {
-      "id": "asset-45a3f8a8bb206cb79b321b54",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-02e29da2e8002dc38caa41c972956e22.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-230ae0bd9d731c42f253f8b55373ba9f.jpg",
-      "title": "流光渐变",
-      "category": "abstract",
-      "credit": "Pexels / Codioful (formerly Gradienta)",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/dark-colorful-lights-on-abstract-background-7130481/",
-      "premium": true
-    },
-    {
-      "id": "asset-0a9966ab46564e199df65524",
-      "kind": "still",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-423dbacc63d9f54455e7008cd7a0922b.jpg",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-2a6ab413f48ccd6e375926e0fefdb47d.jpg",
-      "title": "渐变精选3",
-      "category": "abstract",
-      "credit": "Pexels / Ann Hannes",
-      "license": "Pexels License（免费商用，无需署名）",
-      "sourceURL": "https://www.pexels.com/photo/close-up-of-rough-wall-20387209/",
-      "premium": true
-    },
     {
       "id": "asset-c0c1c71a595c16a1a0203604",
       "kind": "still",
@@ -787,7 +643,7 @@
       "credit": "Free Nature Stock / CC0",
       "license": "CC0 1.0 公共领域贡献（Free Nature Stock 官方声明 CC0，允许再分发含商用）",
       "sourceURL": "https://freenaturestock.com/video/flying-toward-the-milky-way/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-5a060754ea57b1ad0a6922bc",
@@ -799,7 +655,7 @@
       "credit": "Pexels / Jorryn Morais",
       "license": "Pexels License（免费商用，无需署名）",
       "sourceURL": "https://www.pexels.com/video/time-lapse-of-a-starry-night-sky-14922976/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-1b84c2ce5a71aa629a8d22dc",
@@ -1615,7 +1471,7 @@
       "credit": "hilmiisilak",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/photo/28399058/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-0e3e158ab97ed0ee62b68848",
@@ -1651,7 +1507,7 @@
       "credit": "Pexels creator",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/video/17410513/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-a0ea528ebc928b52dd80b05d",
@@ -1795,7 +1651,7 @@
       "credit": "Pexels creator",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/video/14740120/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-5081bbbf235ffc96e5456281",
@@ -1867,7 +1723,7 @@
       "credit": "Pexels creator",
       "license": "Uploader confirms App distribution rights",
       "sourceURL": "https://www.pexels.com/video/12339984/",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-524fe865a9f5d8f8b3a45d71",
@@ -1939,7 +1795,7 @@
       "credit": "Uploaded by owner",
       "license": "Owner confirmed permission for app distribution",
       "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-7f8907a8acb88a8816a7b2f3",
@@ -1951,7 +1807,7 @@
       "credit": "Uploaded by owner",
       "license": "Owner confirmed permission for app distribution",
       "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-6e145e911dc2960cb7add260",
@@ -1963,7 +1819,7 @@
       "credit": "Uploaded by owner",
       "license": "Owner confirmed permission for app distribution",
       "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-5325b9a2afbd12560274d7a0",
@@ -1975,7 +1831,7 @@
       "credit": "Uploaded by owner",
       "license": "Owner confirmed permission for app distribution",
       "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-cece9fbaa94d702075144779",
@@ -2239,7 +2095,7 @@
       "credit": "Uploaded by owner",
       "license": "Owner confirmed permission for app distribution",
       "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
+      "premium": true
     },
     {
       "id": "asset-4de6b8da363e8a8a9a8351e7",
@@ -2427,6 +2283,150 @@
       "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-4929ba827e082fca3128e10585076120.jpg",
       "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-634401b3b9abd5778b2a364c561985fa.jpg",
       "title": "Blossoms in Pink",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-b060c404c8fdc59af5b97117",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-6ff0e62b7b3c921ee4b7874413c97301.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-89d329b8196b32b04ab0dcecfb39d584.jpg",
+      "title": "Winter Room · Motion Loop",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-3a004d3e14b0a8cc76434785",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-2d544ce9e268d1040f2956be7e3cdad9.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-4d4ee4e5f1054bfee2fc3fad559ad04d.jpg",
+      "title": "Underwater Friend · Photo Motion",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-fc5e9d1654c80ce728d85096",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9d419124e8622c3312e07f7a565d1c4b.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-62f48935fcafe211c1809c5f5b543622.jpg",
+      "title": "Spider Web · Motion Loop",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-449fcae8681ebece9f427445",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-527641508af32572423e3a188e07e22f.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9d7b39218b11658a719a8ea4de39099b.jpg",
+      "title": "Red Leaves · Photo Motion",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-0a66807d38be166270ee68bc",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d9161f710112189bd18364a8a97c475e.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-fdc8f75c3869bcab99a3c969cbc59917.jpg",
+      "title": "Midnight Motion · Motion Loop",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-d56b53693e70a1cf4a55f734",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9b71d3cf0b6a3ddd5d12ba752d6b44b2.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-1f15c3633d39ef142a9db3a831ce6764.jpg",
+      "title": "Hero Cat · Motion Loop",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-c828a10d15b15b0af136e4be",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-4350897eaf0a18b7d94f5979d317ff75.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-ced1ca21c66aedb1df7f77855ab38c8a.jpg",
+      "title": "Halloween Ghost · Motion Loop",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-5f955ebae571760a872f0613",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-7659fd38ea2b7326990bd416bf784da4.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-00375297aa5a8573979500fecec93e0d.jpg",
+      "title": "Flame Rose · Photo Motion",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-8bd52c097ccfd3c35e863fa8",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-6c23a9d178de09c829c615d477959042.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-422f478884366c00d90399500bd69c58.jpg",
+      "title": "Cartoon Friend · Photo Motion",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-ffdea73346529a390cc71b45",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-b86eb55b1e20267b41a87de3537bff3b.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-2cb9de095fd946fa4b9e83b78b05eb24.jpg",
+      "title": "Blue Ocean · Photo Motion",
+      "category": "ocean",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-fcd70d0d5da2f23f967442bc",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-6a200e6aa71ef34e7011443be73b8104.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9c7496d637c26425b4af601a8ac23711.jpg",
+      "title": "Autumn Walk · Photo Motion",
+      "category": "nature",
+      "credit": "Uploaded by owner",
+      "license": "Owner confirmed permission for app distribution",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "premium": false
+    },
+    {
+      "id": "asset-7acd08dcddf4e3ebbd23706b",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-87a0806cf1f3ed2812a4562e2066be2f.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-f1c16a9680cc6a510e0aa11c2366c667.jpg",
+      "title": "Autumn Canopy · Photo Motion",
       "category": "nature",
       "credit": "Uploaded by owner",
       "license": "Owner confirmed permission for app distribution",
