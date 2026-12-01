@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "items": [
+    {
+      "id": "asset-8fefafe2e1071cb501b6a9e2",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-4f23294be2220c58a6f5c1e208ef8b31.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-05c2146fcd977c3aa289432a9fc10810.jpg",
+      "title": "IMG_1251",
+      "category": "abstract",
+      "credit": "用户提供",
+      "license": "用户确认可公开发布",
+      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
+      "studioFolder": "bacf81b32d8a",
+      "premium": true
+    }
+  ]
+}
