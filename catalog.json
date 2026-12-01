@@ -1,7 +1,103 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T07:52:09Z",
+  "updatedAt": "2026-12-01T07:58:06Z",
   "items": [
+    {
+      "id": "asset-87b4e0c5abf293da624ba01e",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-a83473130050eb5bcc089f379d320f97.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-dd9e6f0a428cd8968210d394358a25ee.jpg",
+      "title": "素色世界精选2",
+      "category": "minimal",
+      "credit": "Pexels / Valeria Nikitina",
+      "license": "Pexels License（免费商用，无需署名）",
+      "sourceURL": "https://www.pexels.com/photo/painted-surface-11429036/",
+      "premium": false
+    },
+    {
+      "id": "asset-bc2d4523abdda150a140347b",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-b02f9e989c3dfb56ef571aa0f2a830e9.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-adf2bcd37ae4cdcfe47d539bb0036175.jpg",
+      "title": "素色世界动态2",
+      "category": "minimal",
+      "credit": "Pexels / KATRIN  BOLOVTSOVA",
+      "license": "Pexels License（免费商用，无需署名）",
+      "sourceURL": "https://www.pexels.com/video/geometric-sculptures-7296559/",
+      "premium": false
+    },
+    {
+      "id": "asset-e94db2774e7fe15343a674be",
+      "kind": "live",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-78715e8d3de7524345e6879e75db0a19.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-14cb66a2ecc184564e1c3cf7c0af39ef.jpg",
+      "title": "素色世界动态1",
+      "category": "minimal",
+      "credit": "Pexels / KATRIN  BOLOVTSOVA",
+      "license": "Pexels License（免费商用，无需署名）",
+      "sourceURL": "https://www.pexels.com/video/geometric-sculptures-7296547/",
+      "premium": false
+    },
+    {
+      "id": "asset-e7a714451132442e1dfdca84",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9a3ba8c8ba2fa226387ea310e6a0074d.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-f73f10d57e6a173102f9507c30590d9d.jpg",
+      "title": "素色世界精选4",
+      "category": "minimal",
+      "credit": "Pexels / Polina ⠀",
+      "license": "Pexels License（免费商用，无需署名）",
+      "sourceURL": "https://www.pexels.com/photo/a-close-up-shot-of-an-abstract-painting-6108841/",
+      "premium": false
+    },
+    {
+      "id": "asset-98f8400cf5600bf04b348839",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-23346c51e1252b1f165ebb482e612686.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-cc606d05494ddb5bfc1bdec62bb1e36a.jpg",
+      "title": "素色世界精选1",
+      "category": "minimal",
+      "credit": "Pexels / kaboompics",
+      "license": "Pexels License（免费商用，无需署名）",
+      "sourceURL": "https://www.pexels.com/photo/painted-wall-surface-4710928/",
+      "premium": false
+    },
+    {
+      "id": "asset-780ef2b20912c578e8e95618",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-b1b8943225d7ce38e6f76baffddb4238.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9bb0a12662d64fcf9e51627146325048.jpg",
+      "title": "素净时光",
+      "category": "minimal",
+      "credit": "Pexels / Steve A Johnson",
+      "license": "Pexels License（免费商用，无需署名）",
+      "sourceURL": "https://www.pexels.com/photo/canvas-on-white-wall-24600252/",
+      "premium": false
+    },
+    {
+      "id": "asset-c3a34c8a6829e11b733d9512",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-6c3cf9058b57ae34693ff930911f21af.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-204f39d371b4bbcaa9f4d71208dd5384.jpg",
+      "title": "奶油云朵",
+      "category": "minimal",
+      "credit": "Pexels / Tamanna Rumee",
+      "license": "Pexels License（免费商用，无需署名）",
+      "sourceURL": "https://www.pexels.com/photo/purple-and-yellow-abstract-painting-8749146/",
+      "premium": false
+    },
+    {
+      "id": "asset-cad4ac66518e2a0e114eac7b",
+      "kind": "still",
+      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-b1bc0c80741a76f97a807d50c79c91e5.jpg",
+      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-38815355f3c5bd5279c23a4ad94c227d.jpg",
+      "title": "柔雾裸色",
+      "category": "minimal",
+      "credit": "Pexels / Eva Bronzini",
+      "license": "Pexels License（免费商用，无需署名）",
+      "sourceURL": "https://www.pexels.com/photo/close-up-photo-of-white-blank-paper-7967943/",
+      "premium": false
+    },
     {
       "id": "asset-72dc3695d7a623943f157ce7",
       "kind": "still",
@@ -472,66 +568,6 @@
       "credit": "原创 AI 生成内容（WorkBuddy 生成，本项目自有）",
       "license": "原创生成内容；项目所有者确认可用于 App 分发",
       "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": true
-    },
-    {
-      "id": "commons-197917900",
-      "title": "Boreal Glow",
-      "kind": "live",
-      "category": "abstract",
-      "credit": "NASA's Scientific Visualization Studio - Amentum Services, Inc./Mike Toillion · Wikimedia Commons",
-      "sourceURL": "https://commons.wikimedia.org/wiki/File:Alaskan_Aurora_Time_Lapse_(SVS15077).webm",
-      "license": "Public domain",
-      "tags": [
-        "sky",
-        "night"
-      ],
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/commons-197917900-hd-thumb.jpg",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/commons-197917900-hd.mp4",
-      "quality": {
-        "sourceWidth": 4240,
-        "sourceHeight": 2832,
-        "outputWidth": 1440,
-        "outputHeight": 2560,
-        "upscaled": false
-      },
-      "premium": true
-    },
-    {
-      "id": "commons-202410686",
-      "title": "Nebula Drift",
-      "kind": "live",
-      "category": "abstract",
-      "credit": "Producer: Gregory Bacon (STScI), Frank Summers (STScI); Visualization: Leah Hustak (STScI), Christian Nieves (STScI), Al · Wikimedia Commons",
-      "sourceURL": "https://commons.wikimedia.org/wiki/File:Multiwavelength_Flight_into_the_Cat%E2%80%99s_Head_Nebula_(1505697).webm",
-      "license": "Public domain",
-      "tags": [
-        "night"
-      ],
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/commons-202410686-hd-thumb.jpg",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/commons-202410686-hd.mp4",
-      "quality": {
-        "sourceWidth": 2160,
-        "sourceHeight": 3840,
-        "outputWidth": 2160,
-        "outputHeight": 3840,
-        "upscaled": false
-      },
-      "premium": true
-    },
-    {
-      "id": "commons-173367376",
-      "title": "Galaxy in Motion",
-      "kind": "live",
-      "category": "abstract",
-      "credit": "NASA's Scientific Visualization Studio - eMITS/Adriana Manrique Gutierrez, eMITS/Jonathan North, eMITS/Joy Ng · Wikimedia Commons",
-      "sourceURL": "https://commons.wikimedia.org/wiki/File:The_Heliosphere_Within_The_Milky_Way_Galaxy_(SVS20406_-_MilkyWayZoom_30fps_proRes_wStars).webm",
-      "license": "Public domain",
-      "tags": [
-        "night"
-      ],
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/commons-173367376-thumb.jpg",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/commons-173367376.mp4",
       "premium": true
     },
     {
@@ -2290,18 +2326,6 @@
       "premium": false
     },
     {
-      "id": "asset-b060c404c8fdc59af5b97117",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-6ff0e62b7b3c921ee4b7874413c97301.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-89d329b8196b32b04ab0dcecfb39d584.jpg",
-      "title": "Winter Room · Motion Loop",
-      "category": "nature",
-      "credit": "Uploaded by owner",
-      "license": "Owner confirmed permission for app distribution",
-      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
-    },
-    {
       "id": "asset-3a004d3e14b0a8cc76434785",
       "kind": "live",
       "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-2d544ce9e268d1040f2956be7e3cdad9.mp4",
@@ -2314,59 +2338,11 @@
       "premium": false
     },
     {
-      "id": "asset-fc5e9d1654c80ce728d85096",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9d419124e8622c3312e07f7a565d1c4b.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-62f48935fcafe211c1809c5f5b543622.jpg",
-      "title": "Spider Web · Motion Loop",
-      "category": "nature",
-      "credit": "Uploaded by owner",
-      "license": "Owner confirmed permission for app distribution",
-      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
-    },
-    {
       "id": "asset-449fcae8681ebece9f427445",
       "kind": "live",
       "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-527641508af32572423e3a188e07e22f.mp4",
       "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9d7b39218b11658a719a8ea4de39099b.jpg",
       "title": "Red Leaves · Photo Motion",
-      "category": "nature",
-      "credit": "Uploaded by owner",
-      "license": "Owner confirmed permission for app distribution",
-      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
-    },
-    {
-      "id": "asset-0a66807d38be166270ee68bc",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-d9161f710112189bd18364a8a97c475e.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-fdc8f75c3869bcab99a3c969cbc59917.jpg",
-      "title": "Midnight Motion · Motion Loop",
-      "category": "nature",
-      "credit": "Uploaded by owner",
-      "license": "Owner confirmed permission for app distribution",
-      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
-    },
-    {
-      "id": "asset-d56b53693e70a1cf4a55f734",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-9b71d3cf0b6a3ddd5d12ba752d6b44b2.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-1f15c3633d39ef142a9db3a831ce6764.jpg",
-      "title": "Hero Cat · Motion Loop",
-      "category": "nature",
-      "credit": "Uploaded by owner",
-      "license": "Owner confirmed permission for app distribution",
-      "sourceURL": "https://github.com/cc9166/video-to-live-wallpapers",
-      "premium": false
-    },
-    {
-      "id": "asset-c828a10d15b15b0af136e4be",
-      "kind": "live",
-      "resource": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-4350897eaf0a18b7d94f5979d317ff75.mp4",
-      "thumbnail": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/studio-ced1ca21c66aedb1df7f77855ab38c8a.jpg",
-      "title": "Halloween Ghost · Motion Loop",
       "category": "nature",
       "credit": "Uploaded by owner",
       "license": "Owner confirmed permission for app distribution",

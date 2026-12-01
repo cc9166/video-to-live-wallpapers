@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T07:52:09Z",
-  "release": "33d740256d234ae4",
-  "total": 628,
+  "updatedAt": "2026-12-01T07:58:06Z",
+  "release": "a542fda0a916452f",
+  "total": 616,
   "categories": [
     {
       "id": "dab746c5441a",
@@ -73,7 +73,7 @@
       "order": 1,
       "counts": {
         "still": 9,
-        "live": 14
+        "live": 11
       }
     },
     {
@@ -84,7 +84,7 @@
       "order": 2,
       "counts": {
         "still": 23,
-        "live": 10
+        "live": 7
       },
       "names": {
         "en": "Light & Abstract",
@@ -228,7 +228,7 @@
       "order": 6,
       "counts": {
         "still": 8,
-        "live": 4
+        "live": 2
       },
       "names": {
         "en": "Minimal",
@@ -325,7 +325,7 @@
       "order": 8,
       "counts": {
         "still": 18,
-        "live": 8
+        "live": 7
       }
     },
     {
@@ -552,7 +552,7 @@
       "order": 15,
       "counts": {
         "still": 20,
-        "live": 25
+        "live": 23
       },
       "names": {
         "en": "Forest Retreat",
@@ -685,7 +685,7 @@
       "order": 18,
       "counts": {
         "still": 12,
-        "live": 7
+        "live": 6
       }
     },
     {
@@ -799,13 +799,12 @@
   ],
   "pages": [
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/33d740256d234ae4/page-001.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/a542fda0a916452f/page-001.json",
       "count": 40,
       "folders": [
         "348b2fd372e5",
         "46393309b7a6",
         "5f5a1f430317",
-        "62ed5f5ace8f",
         "698a9e9089cd",
         "abstract",
         "bb6a421baa5b",
@@ -842,16 +841,11 @@
         {
           "folder": "5f5a1f430317",
           "kind": "live",
-          "count": 3
+          "count": 2
         },
         {
           "folder": "5f5a1f430317",
           "kind": "still",
-          "count": 3
-        },
-        {
-          "folder": "62ed5f5ace8f",
-          "kind": "live",
           "count": 3
         },
         {
@@ -867,7 +861,7 @@
         {
           "folder": "abstract",
           "kind": "still",
-          "count": 4
+          "count": 7
         },
         {
           "folder": "bb6a421baa5b",
@@ -881,18 +875,13 @@
         },
         {
           "folder": "f155a6a5a1e1",
-          "kind": "live",
-          "count": 1
-        },
-        {
-          "folder": "f155a6a5a1e1",
           "kind": "still",
-          "count": 4
+          "count": 5
         },
         {
           "folder": "nature",
           "kind": "still",
-          "count": 1
+          "count": 2
         },
         {
           "folder": "ocean",
@@ -907,7 +896,7 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/33d740256d234ae4/page-002.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/a542fda0a916452f/page-002.json",
       "count": 40,
       "folders": [
         "",
@@ -915,13 +904,13 @@
         "46393309b7a6",
         "5f5a1f430317",
         "62ed5f5ace8f",
+        "88c51cba0a63",
         "91dbdfa1fee3",
         "a2860fd76eea",
         "abstract",
         "d421f61b2624",
         "f155a6a5a1e1",
         "mountains",
-        "nature",
         "ocean"
       ],
       "kinds": [
@@ -960,6 +949,11 @@
           "count": 3
         },
         {
+          "folder": "88c51cba0a63",
+          "kind": "still",
+          "count": 4
+        },
+        {
           "folder": "91dbdfa1fee3",
           "kind": "live",
           "count": 5
@@ -982,7 +976,7 @@
         {
           "folder": "abstract",
           "kind": "still",
-          "count": 5
+          "count": 2
         },
         {
           "folder": "d421f61b2624",
@@ -992,22 +986,17 @@
         {
           "folder": "d421f61b2624",
           "kind": "still",
-          "count": 1
+          "count": 2
         },
         {
           "folder": "f155a6a5a1e1",
           "kind": "still",
-          "count": 2
+          "count": 1
         },
         {
           "folder": "mountains",
           "kind": "live",
           "count": 2
-        },
-        {
-          "folder": "nature",
-          "kind": "still",
-          "count": 1
         },
         {
           "folder": "ocean",
@@ -1017,12 +1006,13 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/33d740256d234ae4/page-003.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/a542fda0a916452f/page-003.json",
       "count": 40,
       "folders": [
         "88c51cba0a63",
+        "abstract",
         "cf21b65f2f16",
-        "d421f61b2624"
+        "dab746c5441a"
       ],
       "kinds": [
         "live",
@@ -1032,27 +1022,31 @@
         {
           "folder": "88c51cba0a63",
           "kind": "still",
-          "count": 29
+          "count": 25
+        },
+        {
+          "folder": "abstract",
+          "kind": "still",
+          "count": 1
         },
         {
           "folder": "cf21b65f2f16",
           "kind": "live",
-          "count": 10
+          "count": 11
         },
         {
-          "folder": "d421f61b2624",
+          "folder": "dab746c5441a",
           "kind": "still",
-          "count": 1
+          "count": 3
         }
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/33d740256d234ae4/page-004.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/a542fda0a916452f/page-004.json",
       "count": 40,
       "folders": [
         "62ed5f5ace8f",
         "abstract",
-        "cf21b65f2f16",
         "dab746c5441a"
       ],
       "kinds": [
@@ -1073,27 +1067,22 @@
         {
           "folder": "abstract",
           "kind": "live",
-          "count": 2
+          "count": 1
         },
         {
           "folder": "abstract",
           "kind": "still",
-          "count": 1
-        },
-        {
-          "folder": "cf21b65f2f16",
-          "kind": "live",
-          "count": 1
+          "count": 6
         },
         {
           "folder": "dab746c5441a",
           "kind": "still",
-          "count": 19
+          "count": 16
         }
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/33d740256d234ae4/page-005.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/a542fda0a916452f/page-005.json",
       "count": 40,
       "folders": [
         "6096c04c2bfd",
@@ -1129,18 +1118,18 @@
         },
         {
           "folder": "abstract",
+          "kind": "still",
+          "count": 2
+        },
+        {
+          "folder": "bb6a421baa5b",
           "kind": "live",
           "count": 2
         },
         {
-          "folder": "abstract",
-          "kind": "still",
-          "count": 8
-        },
-        {
           "folder": "bb6a421baa5b",
           "kind": "still",
-          "count": 3
+          "count": 9
         },
         {
           "folder": "dab746c5441a",
@@ -1150,10 +1139,11 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/33d740256d234ae4/page-006.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/a542fda0a916452f/page-006.json",
       "count": 40,
       "folders": [
         "46393309b7a6",
+        "698a9e9089cd",
         "bb6a421baa5b",
         "f155a6a5a1e1",
         "minimal"
@@ -1174,14 +1164,14 @@
           "count": 8
         },
         {
-          "folder": "bb6a421baa5b",
+          "folder": "698a9e9089cd",
           "kind": "live",
-          "count": 2
+          "count": 1
         },
         {
           "folder": "bb6a421baa5b",
           "kind": "still",
-          "count": 7
+          "count": 1
         },
         {
           "folder": "f155a6a5a1e1",
@@ -1191,12 +1181,12 @@
         {
           "folder": "f155a6a5a1e1",
           "kind": "still",
-          "count": 3
+          "count": 12
         },
         {
           "folder": "minimal",
           "kind": "live",
-          "count": 4
+          "count": 2
         },
         {
           "folder": "minimal",
@@ -1206,13 +1196,12 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/33d740256d234ae4/page-007.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/a542fda0a916452f/page-007.json",
       "count": 40,
       "folders": [
         "698a9e9089cd",
         "ac34e157432d",
-        "ca8cae607d72",
-        "f155a6a5a1e1"
+        "ca8cae607d72"
       ],
       "kinds": [
         "live",
@@ -1222,7 +1211,7 @@
         {
           "folder": "698a9e9089cd",
           "kind": "live",
-          "count": 4
+          "count": 3
         },
         {
           "folder": "698a9e9089cd",
@@ -1247,21 +1236,16 @@
         {
           "folder": "ca8cae607d72",
           "kind": "still",
-          "count": 1
-        },
-        {
-          "folder": "f155a6a5a1e1",
-          "kind": "still",
-          "count": 9
+          "count": 11
         }
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/33d740256d234ae4/page-008.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/a542fda0a916452f/page-008.json",
       "count": 40,
       "folders": [
         "a2860fd76eea",
-        "ca8cae607d72",
+        "mountains",
         "ocean"
       ],
       "kinds": [
@@ -1277,12 +1261,17 @@
         {
           "folder": "a2860fd76eea",
           "kind": "still",
-          "count": 7
+          "count": 10
         },
         {
-          "folder": "ca8cae607d72",
+          "folder": "mountains",
+          "kind": "live",
+          "count": 3
+        },
+        {
+          "folder": "mountains",
           "kind": "still",
-          "count": 10
+          "count": 4
         },
         {
           "folder": "ocean",
@@ -1297,11 +1286,10 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/33d740256d234ae4/page-009.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/a542fda0a916452f/page-009.json",
       "count": 40,
       "folders": [
         "88c51cba0a63",
-        "a2860fd76eea",
         "mountains",
         "nature"
       ],
@@ -1316,32 +1304,23 @@
           "count": 1
         },
         {
-          "folder": "a2860fd76eea",
-          "kind": "still",
-          "count": 3
-        },
-        {
-          "folder": "mountains",
-          "kind": "live",
-          "count": 3
-        },
-        {
           "folder": "mountains",
           "kind": "still",
-          "count": 26
+          "count": 22
         },
         {
           "folder": "nature",
           "kind": "live",
-          "count": 7
+          "count": 17
         }
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/33d740256d234ae4/page-010.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/a542fda0a916452f/page-010.json",
       "count": 40,
       "folders": [
         "348b2fd372e5",
+        "architecture",
         "nature"
       ],
       "kinds": [
@@ -1352,17 +1331,27 @@
         {
           "folder": "348b2fd372e5",
           "kind": "live",
-          "count": 1
+          "count": 2
         },
         {
           "folder": "348b2fd372e5",
           "kind": "still",
-          "count": 4
+          "count": 10
+        },
+        {
+          "folder": "architecture",
+          "kind": "live",
+          "count": 2
+        },
+        {
+          "folder": "architecture",
+          "kind": "still",
+          "count": 3
         },
         {
           "folder": "nature",
           "kind": "live",
-          "count": 18
+          "count": 6
         },
         {
           "folder": "nature",
@@ -1372,10 +1361,9 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/33d740256d234ae4/page-011.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/a542fda0a916452f/page-011.json",
       "count": 40,
       "folders": [
-        "348b2fd372e5",
         "5f5a1f430317",
         "architecture",
         "d421f61b2624"
@@ -1385,16 +1373,6 @@
         "still"
       ],
       "groups": [
-        {
-          "folder": "348b2fd372e5",
-          "kind": "live",
-          "count": 1
-        },
-        {
-          "folder": "348b2fd372e5",
-          "kind": "still",
-          "count": 6
-        },
         {
           "folder": "5f5a1f430317",
           "kind": "live",
@@ -1408,22 +1386,27 @@
         {
           "folder": "architecture",
           "kind": "live",
-          "count": 3
+          "count": 1
         },
         {
           "folder": "architecture",
           "kind": "still",
-          "count": 12
+          "count": 9
         },
         {
           "folder": "d421f61b2624",
           "kind": "live",
           "count": 6
+        },
+        {
+          "folder": "d421f61b2624",
+          "kind": "still",
+          "count": 12
         }
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/33d740256d234ae4/page-012.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/a542fda0a916452f/page-012.json",
       "count": 40,
       "folders": [
         "d421f61b2624"
@@ -1440,7 +1423,7 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/33d740256d234ae4/page-013.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/a542fda0a916452f/page-013.json",
       "count": 40,
       "folders": [
         "d421f61b2624"
@@ -1457,7 +1440,7 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/33d740256d234ae4/page-014.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/a542fda0a916452f/page-014.json",
       "count": 40,
       "folders": [
         "d421f61b2624"
@@ -1474,7 +1457,7 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/33d740256d234ae4/page-015.json",
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/a542fda0a916452f/page-015.json",
       "count": 40,
       "folders": [
         "d421f61b2624"
@@ -1491,8 +1474,8 @@
       ]
     },
     {
-      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/33d740256d234ae4/page-016.json",
-      "count": 28,
+      "url": "https://raw.githubusercontent.com/cc9166/video-to-live-wallpapers/main/releases/a542fda0a916452f/page-016.json",
+      "count": 16,
       "folders": [
         "abstract",
         "ac34e157432d",
@@ -1517,7 +1500,7 @@
         {
           "folder": "d421f61b2624",
           "kind": "still",
-          "count": 19
+          "count": 7
         },
         {
           "folder": "minimal",
@@ -1538,13 +1521,8 @@
     "asset-ffdea73346529a390cc71b45",
     "asset-8bd52c097ccfd3c35e863fa8",
     "asset-5f955ebae571760a872f0613",
-    "asset-c828a10d15b15b0af136e4be",
-    "asset-d56b53693e70a1cf4a55f734",
-    "asset-0a66807d38be166270ee68bc",
     "asset-449fcae8681ebece9f427445",
-    "asset-fc5e9d1654c80ce728d85096",
     "asset-3a004d3e14b0a8cc76434785",
-    "asset-b060c404c8fdc59af5b97117",
     "asset-6228da98f1af41790d41db42",
     "asset-5858702f6bbbd42bf4f9a388",
     "asset-e5d7371444adf48ff627c546",
@@ -1691,9 +1669,6 @@
     "asset-c62c6d15bd22bde49a1b5676",
     "asset-258746cc77f69fa169844b3a",
     "nasa-carina-stars",
-    "commons-173367376",
-    "commons-202410686",
-    "commons-197917900",
     "asset-cb8e2b74f80b30796acbba9f",
     "asset-ac7531055516ff647dbaa3dd",
     "asset-27646856584b4e838acc2098",
@@ -1743,8 +1718,6 @@
     "asset-87b4e0c5abf293da624ba01e",
     "asset-a86233acbe994adc6f819cdb",
     "asset-969f177d0fcce8caff70f71c",
-    "commons-151568289",
-    "commons-65079366",
     "salt-rose",
     "dune-light",
     "asset-13b233b4c4c2d938e58327b0",
@@ -1910,8 +1883,6 @@
     "asset-caf08f59f0f08805b24cee49",
     "asset-fe2d7b487b993a6f3fc3a76a",
     "asset-1c1b02326a8ec424be9da78d",
-    "commons-169009875",
-    "commons-189602483",
     "commons-61810123",
     "commons-131897774",
     "commons-61810011",
